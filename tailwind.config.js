@@ -7,30 +7,31 @@ export default {
   theme: {
     extend: {
       colors: {
+        // White ground, true greys and one cobalt accent (replaces the cream and gold palette).
         accent: {
-          DEFAULT: '#b8860b',
-          light: '#d4a017',
-          dark: '#8b6508',
-          muted: 'rgba(184, 134, 11, 0.12)',
+          DEFAULT: '#1d3fd8',
+          light: '#4d6bea',
+          dark: '#152f9e',
+          muted: 'rgba(29, 63, 216, 0.10)',
         },
         coral: '#c0504d',
         surface: {
-          DEFAULT: '#f5f3ef',
-          deep: '#eae7e1',
+          DEFAULT: '#ffffff',
+          deep: '#ffffff',
           raised: '#ffffff',
-          overlay: '#ede9e3',
+          overlay: '#f1f1f2',
         },
         neutral: {
-          50: '#faf9f7',
-          100: '#f5f3ef',
-          200: '#e8e4dd',
-          300: '#cdc7bc',
-          400: '#a39e94',
-          500: '#7a756c',
-          600: '#5c5850',
-          700: '#3d3a35',
-          800: '#2a2725',
-          900: '#1a1816',
+          50: '#fafafa',
+          100: '#f4f4f5',
+          200: '#e5e5e5',
+          300: '#cfcfcf',
+          400: '#6b6b6b',
+          500: '#575757',
+          600: '#444444',
+          700: '#303030',
+          800: '#1f1f1f',
+          900: '#111111',
         },
       },
       fontFamily: {
