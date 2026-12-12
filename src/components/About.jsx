@@ -11,8 +11,8 @@ const About = () => {
 
     const leadership = [
         { label: 'Ownership', detail: 'AI portfolio — strategy, roadmap, architecture, delivery' },
-        { label: 'Stakeholders', detail: 'C-suite sponsorship (CEO, CFO, COO, CLO) and director-level partners' },
-        { label: 'Team', detail: '2 engineers, mentored toward full-time roles' },
+        { label: 'Stakeholders', detail: 'C-suite sponsorship and director-level partners' },
+        { label: 'Team', detail: 'Lead the AI team and coach engineers on building with AI' },
         { label: 'Delivery', detail: 'Discovery and brainstorming through build, validation, and rollout' },
     ];
 
@@ -38,11 +38,10 @@ const About = () => {
                         </h2>
 
                         {/* Stats row */}
-                        <div className="grid grid-cols-3 gap-4 pt-8 border-t border-neutral-200">
+                        <div className="grid grid-cols-2 gap-4 pt-8 border-t border-neutral-200">
                             {[
                                 { value: '11', label: 'Shipped' },
                                 { value: '5', label: 'In Production' },
-                                { value: '2', label: 'Engineers Led' },
                             ].map((stat, i) => (
                                 <div key={i}>
                                     <p className="font-display text-2xl font-bold text-neutral-900">{stat.value}</p>
@@ -71,7 +70,7 @@ const About = () => {
                                 I take initiatives from the first discovery session through production:
                                 framing the problem with directors and C-suite leadership, designing the
                                 system, building it, then proving it works before it earns any autonomy.
-                                I lead a team of two engineers I'm developing toward full-time roles.
+                                I lead the AI team at Harvard Maintenance.
                             </p>
                         </div>
 
