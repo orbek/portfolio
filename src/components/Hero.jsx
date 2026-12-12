@@ -81,7 +81,7 @@ const Hero = () => {
                             </div>
                             <div>
                                 <p className="font-mono text-[10px] text-neutral-400 uppercase tracking-widest mb-1">Team</p>
-                                <p className="font-display text-sm text-neutral-800">Leading 2 engineers</p>
+                                <p className="font-display text-sm text-neutral-800">Leading the AI team</p>
                             </div>
                             <div>
                                 <p className="font-mono text-[10px] text-neutral-400 uppercase tracking-widest mb-1">Founded</p>
