@@ -2,18 +2,9 @@ import { motion } from 'framer-motion';
 
 const About = () => {
     const capabilities = [
-        { area: 'AI Agents & LLM Systems', tools: 'Multi-agent pipelines, tool use, structured output, prompt versioning' },
-        { area: 'Evaluation & AI Safety', tools: 'Golden sets, CI eval gates, confidence calibration, shadow-mode validation' },
-        { area: 'ML & Deep Learning', tools: 'PyTorch, Transformers, Scikit-learn, Feature Engineering' },
-        { area: 'Backend & Data', tools: 'Python, FastAPI, SQLAlchemy, SQL Server, Event-Driven Architecture' },
-        { area: 'Cloud & MLOps', tools: 'AWS Bedrock, Azure, Docker, CI/CD, Model Registry & Versioning' },
-    ];
-
-    const leadership = [
-        { label: 'Ownership', detail: 'AI portfolio — strategy, roadmap, architecture, delivery' },
-        { label: 'Stakeholders', detail: 'C-suite sponsorship and director-level partners' },
-        { label: 'Team', detail: 'Lead the AI team and coach engineers on building with AI' },
-        { label: 'Delivery', detail: 'Discovery and brainstorming through build, validation, and rollout' },
+        { area: 'AI systems', tools: 'LLM applications, workflow orchestration with LangChain, retrieval with LangGraph, and MCP servers' },
+        { area: 'Evaluation and oversight', tools: 'Model benchmarks, tests that observe a workflow without acting, and human review for uncertain decisions' },
+        { area: 'Backend and deployment', tools: 'Python, FastAPI, SQL, and AWS including Bedrock' },
     ];
 
     return (
@@ -30,25 +21,12 @@ const About = () => {
                     >
                         <p className="font-mono text-xs text-accent-dark tracking-[0.3em] uppercase mb-4">About</p>
                         <h2 className="font-display text-3xl md:text-4xl font-bold text-neutral-900 tracking-tight mb-8">
-                            Building intelligent
+                            From the first
                             <br />
-                            systems that
+                            conversation
                             <br />
-                            <span className="text-accent">deliver impact.</span>
+                            <span className="text-accent">to rollout.</span>
                         </h2>
-
-                        {/* Stats row */}
-                        <div className="grid grid-cols-2 gap-4 pt-8 border-t border-neutral-200">
-                            {[
-                                { value: '11', label: 'Shipped' },
-                                { value: '5', label: 'In Production' },
-                            ].map((stat, i) => (
-                                <div key={i}>
-                                    <p className="font-display text-2xl font-bold text-neutral-900">{stat.value}</p>
-                                    <p className="font-mono text-[10px] text-neutral-400 uppercase tracking-widest">{stat.label}</p>
-                                </div>
-                            ))}
-                        </div>
                     </motion.div>
 
                     {/* Right column */}
@@ -61,20 +39,24 @@ const About = () => {
                     >
                         <div className="space-y-6 mb-12">
                             <p className="text-lg text-neutral-700 leading-relaxed">
-                                AI Solutions Manager at Harvard Maintenance, where I own the AI
-                                portfolio — setting the roadmap, running discovery with executive
-                                sponsors, and staying hands-on in the architecture. M.S. in Data
-                                Science from UT Austin.
+                                I started at Harvard Maintenance as an AI Business Analyst, moved into
+                                architecture, and now lead the AI portfolio. I work with business teams
+                                to find where AI can help, set the roadmap, and build the systems with
+                                the people who will use them. When the decision still needs a person, I
+                                design the system to hand it back with the context they need.
                             </p>
                             <p className="text-neutral-500 leading-relaxed">
-                                I take initiatives from the first discovery session through production:
-                                framing the problem with directors and C-suite leadership, designing the
-                                system, building it, then proving it works before it earns any autonomy.
-                                I lead the AI team at Harvard Maintenance.
+                                Before Harvard Maintenance, I worked in data and reporting at Miami Dade
+                                College and taught AI and machine learning there. I later consulted for
+                                its School of Science. I also founded Kojo Analytics, where I build data
+                                and AI products, including GrantLens for nonprofits.
                             </p>
                         </div>
 
                         {/* Capabilities */}
+                        <p className="font-mono text-xs text-accent-dark tracking-[0.3em] uppercase mb-6">
+                            What I work with
+                        </p>
                         <div className="space-y-0">
                             {capabilities.map((cap, index) => (
                                 <motion.div
@@ -93,32 +75,6 @@ const About = () => {
                                     </span>
                                 </motion.div>
                             ))}
-                        </div>
-
-                        {/* Leadership & scope */}
-                        <div className="mt-12">
-                            <p className="font-mono text-xs text-accent-dark tracking-[0.3em] uppercase mb-6">
-                                Leadership &amp; Scope
-                            </p>
-                            <div className="space-y-0">
-                                {leadership.map((item, index) => (
-                                    <motion.div
-                                        key={index}
-                                        initial={{ opacity: 0 }}
-                                        whileInView={{ opacity: 1 }}
-                                        viewport={{ once: true }}
-                                        transition={{ delay: index * 0.1 }}
-                                        className="flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-4 py-4 border-b border-neutral-200/80"
-                                    >
-                                        <span className="font-mono text-[10px] text-neutral-400 uppercase tracking-widest shrink-0 sm:w-32 sm:pt-1">
-                                            {item.label}
-                                        </span>
-                                        <span className="text-sm text-neutral-600">
-                                            {item.detail}
-                                        </span>
-                                    </motion.div>
-                                ))}
-                            </div>
                         </div>
                     </motion.div>
                 </div>

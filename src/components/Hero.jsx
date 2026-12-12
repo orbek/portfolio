@@ -51,11 +51,10 @@ const Hero = () => {
                             animate={{ opacity: 1, y: 0 }}
                             transition={{ duration: 0.6, delay: 0.8 }}
                         >
-                            I lead AI initiatives end to end — discovery, architecture,
-                            build, validation, rollout — with executive sponsorship and a
-                            team I'm growing.{' '}
+                            I build AI systems and put them into production.{' '}
                             <span className="text-neutral-800">
-                                Currently AI Solutions Manager at Harvard Maintenance.
+                                At Harvard Maintenance, I lead the AI team and stay hands-on
+                                from the first conversation through design, testing and rollout.
                             </span>
                         </motion.p>
                     </div>
