@@ -16,21 +16,22 @@ const Certifications = () => {
                     >
                         <p className="font-mono text-xs text-accent-dark tracking-[0.3em] uppercase mb-4">Credentials</p>
                         <h2 className="font-display text-3xl md:text-4xl font-bold text-neutral-900 tracking-tight mb-12">
-                            Education &<br />
-                            Certifications
+                            Education &amp;<br />
+                            Selected Training
                         </h2>
 
                         <div className="space-y-8">
                             <div>
                                 <p className="font-display text-lg font-semibold text-neutral-900">
-                                    M.S. Data Science
+                                    M.S. in Data Science
                                 </p>
-                                <p className="text-neutral-500 text-sm">University of Texas at Austin</p>
+                                <p className="text-neutral-500 text-sm">The University of Texas at Austin</p>
+                                <p className="text-neutral-500 text-sm">Coursework included natural language processing.</p>
                                 <p className="font-mono text-xs text-neutral-300 mt-1">2024</p>
                             </div>
                             <div>
                                 <p className="font-display text-lg font-semibold text-neutral-900">
-                                    B.S. Industrial Engineering
+                                    B.S. in Industrial Engineering
                                 </p>
                                 <p className="text-neutral-500 text-sm">FAESA</p>
                                 <p className="font-mono text-xs text-neutral-300 mt-1">2016</p>
@@ -48,10 +49,9 @@ const Certifications = () => {
                     >
                         <div className="space-y-0 mb-10">
                             {[
-                                { area: 'Data Science & AI', count: '10+', detail: 'Python, ML, Deep Learning' },
-                                { area: 'Business Intelligence', count: '8+', detail: 'Power BI, Excel, SQL' },
-                                { area: 'Cloud & DevOps', count: '5+', detail: 'Azure, AWS, Git' },
-                                { area: 'Agile & Management', count: '3+', detail: 'Scrum, Sprint Planning' },
+                                { title: 'Build Reliable AI Agents with Jev, LLMs & MCP', detail: 'Packt live workshop · Certificate of participation', date: 'Oct 2026' },
+                                { title: 'Building Intelligent AI Agents with GraphRAG', detail: 'Packt bootcamp', date: 'Jul 2026' },
+                                { title: 'Generative AI & Agentic AI for Finance', detail: 'Packt training', date: 'Oct–Nov 2025' },
                             ].map((cert, index) => (
                                 <motion.div
                                     key={index}
@@ -59,17 +59,17 @@ const Certifications = () => {
                                     whileInView={{ opacity: 1 }}
                                     viewport={{ once: true }}
                                     transition={{ delay: 0.3 + index * 0.1 }}
-                                    className="flex items-baseline justify-between py-5 border-b border-neutral-200/80"
+                                    className="flex items-baseline justify-between gap-4 py-5 border-b border-neutral-200/80"
                                 >
                                     <div>
-                                        <span className="font-display text-sm font-semibold text-neutral-800">
-                                            {cert.area}
-                                        </span>
-                                        <span className="font-mono text-xs text-neutral-400 ml-3">
+                                        <p className="font-display text-sm font-semibold text-neutral-800">
+                                            {cert.title}
+                                        </p>
+                                        <p className="font-mono text-xs text-neutral-500 mt-1">
                                             {cert.detail}
-                                        </span>
+                                        </p>
                                     </div>
-                                    <span className="font-mono text-xs text-accent">{cert.count}</span>
+                                    <span className="font-mono text-xs text-accent shrink-0">{cert.date}</span>
                                 </motion.div>
                             ))}
                         </div>
