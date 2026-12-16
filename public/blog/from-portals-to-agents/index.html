@@ -1,0 +1,1849 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- Google tag (gtag.js), same property as the rest of databarbosa.com -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-1N3HBP1NTX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-1N3HBP1NTX');
+  gtag('event', 'blog_post_view', { slug: 'from-portals-to-agents' });
+</script>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>From portals to agents | Carlos Barbosa</title>
+<link rel="canonical" href="https://www.databarbosa.com/blog/from-portals-to-agents/">
+<meta property="og:title" content="From portals to agents | Carlos Barbosa">
+<meta property="og:description" content="Carlos Barbosa looks back at how AI agents changed his work in 2026 and what it would take to trust them with more in 2027.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.databarbosa.com/blog/from-portals-to-agents/">
+    <meta name="description" content="Carlos Barbosa looks back at how AI agents changed his work in 2026 and what it would take to trust them with more in 2027.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+
+:root{color-scheme:light dark}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+.dbx{--bg:light-dark(#ffffff,#16191c);--ink:light-dark(#0e1113,#eef1f3);--mute:light-dark(#545d66,#a6b0b9);--panel:light-dark(#d5dbe0,#21262a);--card:light-dark(#f2f4f6,#1d2125);--line:light-dark(#bfc7ce,#353c42);--red:light-dark(#e8251a,#ff5b50);--ant:light-dark(#c4603d,#e88d6b);--oai:light-dark(#3a4350,#b8c2cd);--eco:light-dark(#1f55d4,#7d9dff)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:light-dark(#ffffff,#16191c);overflow-x:clip}
+.dbx{background:var(--bg);color:var(--ink);font:17px/1.65 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+.dbx h1,.dbx h2,.dbx h3{font-family:"Inter Tight",Inter,system-ui,sans-serif;font-weight:700;line-height:1.08;margin:0;color:var(--ink)}
+.dbx h2{font-size:clamp(28px,3.4vw,40px);margin:0 0 20px}
+.dbx p{margin:0 0 18px}
+.dbx a{color:inherit;text-decoration-color:var(--red);text-underline-offset:3px}
+.dbx a:hover{color:var(--red)}
+.dbx .band{padding:clamp(36px,5vw,72px) max(5vw,16px)}
+.dbx .col{max-width:680px;margin:0 auto}
+.dbx .wide{max-width:1120px;margin:0 auto}
+.dbx button{font:inherit;color:inherit}
+.dbx :focus-visible{outline:2px solid var(--red);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){.dbx *,.dbx *::before,.dbx *::after{animation:none!important;transition:none!important}}
+
+
+.hero{background:var(--panel)}
+.hero .wide{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(34px,4.6vw,52px);line-height:1.05}
+.hero .by{color:var(--mute);font-size:15px;margin:18px 0 26px}
+.hero .lede{font-size:19px;line-height:1.55}
+.hero .lede p:last-child{margin:0}
+.hero svg{width:100%;height:auto;display:block}
+.nav{display:flex;gap:8px;flex-wrap:wrap;margin-top:28px}
+.nav a{flex:none;text-decoration:none;font-size:14px;font-weight:600;padding:8px 14px;border-radius:999px;background:var(--bg);border:1px solid var(--line)}
+.nav a:hover{border-color:var(--red);color:var(--ink)}
+@media(max-width:820px){.hero .wide{grid-template-columns:minmax(0,1fr)}.hero svg{max-width:520px;margin:0 auto}}
+
+
+.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 18px}
+.btn{border:1px solid var(--ink);background:var(--ink);color:var(--bg)!important;border-radius:999px;padding:10px 18px;min-height:44px;font-weight:600;font-size:15px;cursor:pointer;display:inline-flex;gap:8px;align-items:center}
+.btn:hover{background:var(--red);border-color:var(--red)}
+.btn svg{width:14px;height:14px}
+.chip{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:8px 14px;min-height:44px;font-size:15px;font-weight:500;cursor:pointer;display:inline-flex;gap:8px;align-items:center}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip i,.dl i,.lh i{width:10px;height:10px;border-radius:50%;background:var(--lane,var(--ink));display:inline-block;flex:none}
+.stat{color:var(--mute);font-size:14px;margin-left:auto}
+.mcp{display:inline-block;font-size:11.5px;font-weight:700;line-height:1;color:#fff;background:var(--red);border-radius:6px;padding:4px 6px;vertical-align:2px}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--lane) 55%,transparent)}100%{box-shadow:0 0 0 14px transparent}}
+
+
+#start .lead{margin-bottom:28px}
+.x25{display:grid;gap:20px}
+.ax{display:grid;grid-template-columns:76px minmax(0,1fr);background:var(--card);border-radius:16px;padding:18px 22px 10px 12px}
+.ax .nm{display:grid;grid-template-rows:28px 64px 64px;font-weight:600;font-size:14px}
+.ax .nm span{align-self:center;display:flex;gap:8px;align-items:center}
+.area{position:relative;display:grid;grid-template-rows:28px 64px 64px}
+.tk{position:relative;border-bottom:1px solid var(--line)}
+.tk span{position:absolute;top:0;font-size:13px;color:var(--mute);transform:translateX(-50%)}
+.tk span::after{content:"";position:absolute;left:50%;top:22px;height:140px;border-left:1px dashed var(--line);opacity:.6}
+.trk{position:relative;border-bottom:1px solid var(--line)}
+.trk:last-child{border-bottom:0}
+.dot{position:absolute;top:50%;width:22px;height:22px;margin:-11px 0 0 -11px;border-radius:50%;border:3px solid var(--bg);background:var(--lane);cursor:pointer;padding:0;z-index:2;transition:transform .2s}
+.dot::before{content:"";position:absolute;inset:-11px}
+.dot:hover{box-shadow:0 0 0 5px color-mix(in srgb,var(--lane) 30%,transparent)}
+.dot.on{width:26px;height:26px;margin:-13px 0 0 -13px;animation:pulse 1.2s ease-out infinite}
+.dot.on b{top:22px}.dot.up.on b{top:auto;bottom:22px}
+.dot b{position:absolute;left:50%;transform:translateX(-50%);white-space:nowrap;font-size:13px;font-weight:600;color:var(--ink);top:20px;background:var(--card);padding:0 4px;border-radius:4px}
+.dot.up b{top:auto;bottom:20px}
+.ph{position:absolute;top:28px;bottom:0;width:2px;margin-left:-1px;background:var(--red);transition:left .6s cubic-bezier(.3,.7,.2,1);z-index:1}
+.dt{background:color-mix(in srgb,var(--lane) 7%,var(--bg));border:1px solid color-mix(in srgb,var(--lane) 35%,var(--bg));border-radius:16px;padding:22px 24px;min-height:220px}
+.dt.in{animation:rise .45s ease-out}
+.dt .meta{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;font-size:14px;color:var(--mute);margin:0 0 6px}
+.dt .who{font-weight:700;color:var(--lane)}
+.dt h3{font-size:26px;margin:0 0 12px}
+.dt ul{margin:0 0 12px;padding-left:20px}
+.dt li{margin:0 0 6px}
+.dt .src{font-size:14px;color:var(--mute)}
+.mx{display:grid;grid-template-columns:170px repeat(2,minmax(0,1fr));gap:10px}
+.mx .h{font-weight:700;font-size:15px;display:flex;gap:8px;align-items:center;padding:0 4px}
+.mx .cap{font-weight:600;font-size:15px;align-self:center;color:var(--mute)}
+.cell{text-align:left;background:color-mix(in srgb,var(--lane) 8%,var(--bg));border:1px solid color-mix(in srgb,var(--lane) 28%,var(--bg));border-radius:12px;padding:14px 16px;cursor:pointer;display:grid;gap:4px;transition:transform .15s,border-color .15s}
+.cell:hover{transform:translateY(-2px);border-color:var(--lane)}
+.cell[aria-pressed=true]{border:2px solid var(--lane);padding:13px 15px}
+.cell strong{font-size:15.5px;line-height:1.3}
+.cell>span{font-size:14px;color:var(--mute);line-height:1.4}
+.cell em{font-style:normal;font-size:13px;font-weight:600;color:var(--lane)}
+.axw{overflow-x:auto;border-radius:16px}
+@media(max-width:700px){.ax{min-width:640px}.mx{grid-template-columns:repeat(2,minmax(0,1fr))}.mx .cap{grid-column:1/-1;margin-top:8px}.mx .corner{display:none}.ax{grid-template-columns:64px minmax(0,1fr);padding-right:16px}.dot b{font-size:12px}}
+
+
+.cd{border-radius:12px;background:color-mix(in srgb,var(--lane) 8%,var(--bg));border:1px solid color-mix(in srgb,var(--lane) 26%,var(--bg));animation:rise .5s ease-out backwards;animation-delay:calc(var(--i) * 45ms);transition:opacity .3s,border-color .2s}
+.cd .hd{display:grid;gap:3px;width:100%;text-align:left;background:none;border:0;padding:12px 14px;cursor:pointer;border-radius:12px}
+.cd .dl{display:flex;gap:7px;align-items:center;font-size:13px;font-weight:600;color:var(--mute)}
+.cd .dl .mcp{margin-left:auto}
+.cd .tt{font-family:"Inter Tight",Inter,sans-serif;font-weight:700;font-size:17px;line-height:1.25}
+.cd .ln{font-size:14px;line-height:1.45;color:var(--mute)}
+.cd .more{display:grid;grid-template-rows:0fr;transition:grid-template-rows .4s ease}
+.cd .more>div{overflow:hidden}
+.cd .more ul{margin:0;padding:0 14px 0 32px;font-size:14.5px;line-height:1.5}
+.cd .more li{margin:0 0 6px}
+.cd .more a{display:inline-block;font-size:13.5px;color:var(--mute);margin:2px 14px 14px}
+.cd.open{border-color:var(--lane)}
+.cd.open .more{grid-template-rows:1fr}
+
+
+.stack3{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:8px 0 28px}
+.stack3>div{border-radius:14px;padding:20px 22px;background:var(--card)}
+.stack3 .base{grid-column:1/-1;background:var(--ink);color:var(--bg)}
+.stack3 h3{font-size:20px;margin:0 0 8px;color:inherit}
+.stack3 p{margin:0;font-size:15.5px;line-height:1.55}
+.stack3 .base h3{display:flex;gap:10px;align-items:center}
+@media(max-width:600px){.stack3{grid-template-columns:minmax(0,1fr)}}
+
+
+.pull{margin:32px 0;padding:0 0 0 22px;border-left:4px solid var(--red);font-family:"Inter Tight",Inter,sans-serif;font-weight:600;font-size:clamp(22px,2.6vw,28px);line-height:1.3}
+
+
+.blocks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:8px 0 28px}
+.blocks div{background:var(--card);border-radius:14px;padding:18px 20px}
+.blocks h3{font-size:18px;margin:0 0 6px}
+.blocks p{margin:0;font-size:15px;line-height:1.55}
+@media(max-width:600px){.blocks{grid-template-columns:minmax(0,1fr)}}
+.qs{list-style:none;margin:8px 0 12px;padding:0;display:grid;gap:10px}
+.qs label{display:grid;grid-template-columns:28px minmax(0,1fr);gap:14px;align-items:start;background:var(--card);border-radius:14px;padding:16px 18px;cursor:pointer;border:2px solid transparent;transition:border-color .2s,background .2s}
+.qs input{appearance:none;width:28px;height:28px;margin:0;border-radius:8px;border:2px solid var(--line);background:var(--bg);display:grid;place-content:center;cursor:pointer}
+.qs input::before{content:"";width:14px;height:8px;border:3px solid #fff;border-top:0;border-right:0;transform:rotate(-45deg) translate(1px,-2px) scale(0);transition:transform .2s}
+.qs input:checked{background:var(--red);border-color:var(--red)}
+.qs input:checked::before{transform:rotate(-45deg) translate(1px,-2px) scale(1)}
+.qs label:has(input:checked){border-color:var(--red)}
+.qs .n{font-weight:700;color:var(--mute);margin-right:6px}
+.meter{display:flex;align-items:center;gap:14px;margin:6px 0 24px;font-weight:600}
+.meter .bar{flex:1;height:10px;border-radius:999px;background:var(--card);overflow:hidden}
+.meter .bar i{display:block;height:100%;width:0;background:var(--red);border-radius:999px;transition:width .5s cubic-bezier(.3,.7,.2,1)}
+
+
+.ask{font-family:"Inter Tight",Inter,sans-serif;font-weight:700;font-size:clamp(24px,3vw,34px);line-height:1.2;margin:28px 0 0}
+
+
+#sources ul{padding-left:20px;font-size:15px;line-height:1.55;color:var(--mute)}
+#sources li{margin:0 0 8px}
+#sources a{color:var(--ink)}
+
+
+.dbx{--panel:light-dark(#e7ecf0,#21262a);--ant:light-dark(#a64725,#ffab89);--red:light-dark(#ce3020,#ff705b)}
+.dbx h2,.dbx h1{letter-spacing:-.035em;text-wrap:balance}
+.dbx h1{font-size:clamp(58px,6.25vw,88px);line-height:.98;letter-spacing:-.055em;margin-bottom:24px}
+.hero{border-bottom:1px solid var(--line)}
+.kicker,.demoTop,#phase{font:600 12px/1.4 ui-monospace,Menlo,monospace;letter-spacing:.08em;text-transform:uppercase}
+.back{display:inline-block;margin-bottom:22px;font:600 13px/1.4 ui-monospace,Menlo,monospace;color:var(--mute);text-decoration:none}
+.back:hover{color:var(--red)}
+.kicker{display:flex;align-items:center;gap:10px;margin-bottom:25px}
+.kicker:before{content:"";width:22px;height:3px;background:var(--red)}
+.dbx .hero .by{margin:20px 0;color:var(--mute);font-weight:500}
+.by span{padding:0 5px}
+.dbx .nav a{padding:6px 11px;font-size:13px}
+.dbx .lede{max-width:480px;font-size:clamp(18px,1.6vw,21px);line-height:1.5}
+.dbx .demo{margin:0;position:relative;border-radius:24px;background:#141b22;padding:18px 24px 24px;color:#fafbfd;box-shadow:0 18px 36px -18px #0c192853;overflow:hidden;width:100%;max-width:540px;justify-self:center}
+.demoTop{display:flex;gap:6px;align-items:center;color:#bfccd5;font-size:11px}
+.demoTop span{flex:1}
+.demoTop button{background:#202931;border:1px solid #46505a;cursor:pointer;border-radius:50%;display:grid;place-items:center;width:36px;height:36px;flex:none}
+.demoTop button:hover{background:#39444f}
+.demoTop button svg{width:16px;height:16px}
+.prompt{font:600 clamp(21px,2vw,26px)/1.2 "Inter Tight",Inter,system-ui,sans-serif;margin:12px 0;letter-spacing:-.02em}
+.app rect{fill:#202932;stroke:#42505d;stroke-width:1.5;transition:stroke .28s,fill .28s}
+.app.current rect{stroke:#ff826b;fill:#37292a}
+.app.done rect{stroke:#659b92;fill:#1c302f}
+.app text{font-size:19px;font-weight:600;fill:#fff}
+.app .pending,.app .result{font-size:16.5px;fill:#adbbc7;font-weight:400}
+.app .result{fill:#a5e5cd}
+.app .result,.app .ok,.app.done .pending{opacity:0}
+.app.done .result,.app.done .ok{opacity:1;transition:opacity .3s}
+.app .ok{transform-origin:184px 23px;transform:scale(.6)}
+.app.done .ok{transform:scale(1);transition:opacity .25s,transform .42s cubic-bezier(.3,1.7,.4,1)}
+.demo figcaption{margin-top:14px;background:#222c36;display:grid;align-content:center;gap:5px;min-height:94px;border-radius:12px;padding:12px 16px;font-size:16px;line-height:1.4;text-wrap:pretty}
+#phase{color:#ff967e;font-size:11px}
+.demoLine{position:absolute;bottom:0;left:0;width:100%;height:4px}
+.demoLine i{display:block;height:100%;background:#ff755f;transform-origin:left}
+.dbx #start{padding-top:14px}
+.dbx .mcp{background:#c62e20}
+.dbx .btn,.dbx .chip{font-size:14px;font-weight:600}
+.dbx .hero .wide{grid-template-columns:1fr 1fr}
+@media(max-width:820px){.dbx .hero .wide{grid-template-columns:1fr}.dbx .hero .wide>div,.dbx .demo{max-width:580px;justify-self:center;width:100%}.dbx .lede{max-width:100%}}
+@media(max-width:520px){.dbx .demo{padding:12px 12px 16px;border-radius:18px}.demoTop,.kicker{font-size:10px;letter-spacing:.04em}.demo figcaption{padding:10px 12px;font-size:15px}.dbx h1{font-size:clamp(44px,13.7vw,66px)}.dbx .nav{gap:6px}.dbx .nav a{padding:6px 10px}.demoTop button{width:34px;height:34px}.dbx .prompt{font-size:19px}.dbx .band{padding-inline:16px}}
+.dbx .arr{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;cursor:pointer;border:1px solid var(--line);background:var(--bg)}
+.arr svg{width:16px;height:16px}
+.dbx .arr:hover,.dbx .chip:hover{border-color:var(--ink)}
+.dbx .ctl{gap:7px;margin:0}
+.dbx .ctl .btn{padding:8px 14px;min-width:124px;justify-content:center}
+.dbx .ctl .chip{padding:7px 12px}
+.dbx .stat{font-variant-numeric:tabular-nums;font-size:13px}
+.dbx .x25{gap:16px}
+.dbx .ax{grid-template-columns:108px minmax(0,1fr)}
+.dbx .dot.on{animation-iteration-count:2}
+.dbx .dt .src,.dbx #focus26 p{margin:0}
+.dbx .dt{scroll-margin-top:20px;min-height:244px}
+.dbx .x25 .dot.up{top:29%}
+.dbx .dot[data-k=c2]{top:72%}
+.dbx .dot.up b{bottom:18px}
+.dbx .dot[data-k=c2] b{top:16px}
+.dbx .trk{overflow:visible}
+.dbx .area,.dbx .ax .nm{grid-template-rows:28px 84px 84px}
+.dbx .tk span:after{height:168px}
+.smallDates{display:none}
+.dbx .showcase{margin:16px 0 30px}
+#track26{display:flex;gap:4px;margin-bottom:8px}
+#track26 button{flex:1;display:grid;align-items:center;background:none;border:0;cursor:pointer;padding:0;height:32px}
+#track26 button:after{content:"";height:6px;background:color-mix(in srgb,var(--lane) 30%,var(--bg));border-radius:5px;transition:background .3s,height .3s}
+#track26 .past:after,#track26 button:hover:after{background:var(--lane)}
+#track26 button[aria-pressed=true]:after{height:14px;background:var(--lane)}
+#focus26{display:grid;grid-template-columns:2fr 3fr;gap:32px;background:color-mix(in srgb,var(--lane) 7%,var(--bg));border-left:4px solid var(--lane);border-radius:4px 14px 14px 4px;padding:24px;min-height:230px;align-content:center;transition:background-color .4s}
+#focus26 .stamp{font-size:14px;font-weight:600;color:var(--lane)}
+#focus26 h3{font-size:clamp(25px,2.6vw,34px);letter-spacing:-.025em;margin:8px 0 12px}
+#focus26 p{font-size:16px;color:var(--mute);line-height:1.45}
+#focus26 ul{padding-left:18px;font-size:16px;line-height:1.5;margin:0 0 10px}
+#focus26 li{margin-bottom:6px}
+#focus26 li::marker{color:var(--lane)}
+#focus26 a{color:var(--mute);font-size:14px}
+.dbx .browse{font-size:22px;margin-bottom:16px}
+#tl26{display:grid;gap:10px;align-items:start;grid-template-columns:repeat(3,minmax(0,1fr))}
+#tl26 .cd{animation:rise .38s ease-out backwards}
+#tl26 .hd{position:relative}
+#tl26 .hd:after{content:"+";position:absolute;top:10px;right:13px;font-weight:500;color:var(--lane)}
+#tl26 .open .hd:after{content:"?"}
+#tl26 .dl{padding-right:17px;flex-wrap:wrap;gap:5px}
+#tl26 .cd:hover{border-color:var(--lane)}
+@media(max-width:1060px){#tl26{grid-template-columns:repeat(2,minmax(0,1fr))}.dbx .stat{margin-left:0}.dbx .y26 .stat{order:1;margin-right:30%}.y26 .chip{order:2}.dbx .ctl{row-gap:10px}}
+@media(max-width:760px){
+ .dbx .axw{display:none}
+ .smallDates{display:grid;grid-template-columns:repeat(5,1fr);gap:5px}
+ .dbx .smallDates button{cursor:pointer;color:var(--lane);background:var(--card);border:0;border-bottom:3px solid var(--lane);border-radius:6px;font-size:13px;font-weight:600;min-height:44px;padding:4px}
+ .dbx .smallDates button[aria-pressed=true]{background:var(--lane);color:var(--bg)}
+ .dbx .dt{padding:18px;font-size:16px}
+ .dbx .cell{padding:12px 10px;overflow-wrap:anywhere}
+ .dbx .cell[aria-pressed=true]{padding:11px 9px}
+ .dbx .y26 .ctl{display:flex;gap:6px}
+ .dbx .y26 .stat{flex-basis:100%;margin:0}
+ .dbx .ctl .chip{font-size:13px;min-height:38px;padding:6px 9px;gap:5px}
+ #focus26,#tl26{grid-template-columns:1fr}
+ #focus26{gap:14px;padding:16px}
+ #focus26 ul{font-size:15px}
+ #track26{gap:3px}
+ .dbx .showcase{margin-top:6px}
+ .dbx .meter{font-size:14px}
+}
+@media(max-width:420px){.dbx .x25 .stat{flex-basis:100%}.dbx .y26 .ctl .btn{min-width:112px}.dbx .dt{font-size:15px}.dbx .mx{gap:7px}}
+.dbx .hero h1{font-size:clamp(58px,6.25vw,88px);line-height:.98}
+.dbx #trk-oai .dot.up{top:50%}
+.dbx .dot.up b,.dbx .dot.up.on b{bottom:16px}
+.dbx .dot[data-k=c2] b{top:15px}
+.dbx .ax .nm,.dbx .area{grid-template-rows:28px 94px 80px}
+.dbx .tk span:after{height:178px}
+.dbx .hero .wide{gap:clamp(22px,3vw,48px)}
+@media(max-width:520px){.dbx .hero h1{font-size:clamp(46px,14vw,66px)}}
+.app.warning.done rect{fill:#332922;stroke:#d9a16a}
+.app.warning.done .result{fill:#ffca90}
+.dbx .ctl .btn{width:144px}
+.dbx .hero h1{letter-spacing:-.045em}
+@media(max-width:1099px) and (min-width:821px),(max-width:550px){.dbx .nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));max-width:395px}.dbx .nav a{text-align:center;padding-inline:3px}}
+@media(max-width:355px){.dbx .nav a{font-size:12px}.dbx .kicker{font-size:9px}.dbx .ctl .btn{width:132px}}
+@media(max-width:520px){.app .pending,.app .result{font-size:18px}.app text{font-size:20px}}
+.fields{display:flex;flex-wrap:wrap;gap:6px;margin-top:15px}
+.dbx .fields .chip{font-size:13px;min-height:38px;padding:6px 13px}
+.dbx .fields .chip:hover{border-color:var(--ink)}
+.dbx #company26{font:500 14px Inter,system-ui,sans-serif;color:var(--ink);border:1px solid var(--line);border-radius:24px;padding:9px 14px;background:var(--bg);min-height:42px;cursor:pointer}
+.y26 button:disabled{opacity:.5;cursor:default}
+.dbx .y26 .stat{margin-left:auto;margin-right:0}
+.dbx .y26 .showcase{margin-top:6px}
+.dbx #focus26 .stamp{color:var(--ink)}
+.field{color:var(--mute);font-size:12px;line-height:1.45;font-weight:600;margin-top:5px}
+#focus26 .field{font-size:14px}
+#sources h3{margin:24px 0 12px;font-size:20px}
+@media(max-width:900px){.dbx .fields .chip{padding:5px 10px}}
+@media(max-width:760px){
+ #track26.long{display:grid;grid-template-columns:repeat(17,1fr);row-gap:0}
+ #track26.long button{height:24px}
+ .dbx .y26 .stat{order:0;flex-basis:auto;margin-left:0}
+ .dbx #company26{order:2;flex:1;min-width:160px;font-size:13px;min-height:36px;padding:6px 10px}
+ .dbx .y26 .ctl{align-items:center}
+ .dbx .fields{gap:5px;margin:10px 0 0}
+ .dbx .fields .chip{font-size:12px;padding:5px 9px;min-height:34px}
+}
+@media(max-width:435px){.dbx .y26 .stat{order:3;font-size:12px}.dbx .y26 #company26{flex:1 0 48%;min-width:132px;max-width:56%}}
+@media(max-width:355px){.dbx .y26 #company26{max-width:100%}.dbx .y26 .stat{flex-basis:100%}}
+#agents{margin-top:52px}
+.dbx .journeys{margin-top:42px}
+.dbx .journeys h3{font-size:clamp(22px,3vw,30px);letter-spacing:-.025em}
+.dbx .journeys p{font-size:15px;line-height:1.55;margin:10px 0 20px;color:var(--mute)}
+#agentRoute{display:grid;gap:8px;grid-template-columns:repeat(6,1fr);position:relative}
+.dbx #agentRoute button{display:grid;gap:9px;align-content:start;position:relative;background:var(--bg);padding:15px;text-align:left;cursor:pointer;border:1px solid var(--line);border-radius:12px;font-size:16px;line-height:1.3;transition:transform .2s,border-color .2s}
+#agentRoute button span{font:600 12px/1.2 ui-monospace,Menlo,monospace;color:var(--mute);display:flex;align-items:center;gap:8px}
+#agentRoute button span:before{content:"";width:8px;height:8px;border:2px solid var(--red);border-radius:50%}
+.dbx #agentRoute button[aria-pressed=true]{border-color:var(--red);box-shadow:inset 0 -3px var(--red)}
+#agentRoute button[aria-pressed=true] span:before{background:var(--red);animation:pulse 1s ease-out 2;--lane:var(--red)}
+.dbx #agentRoute button:hover{border-color:var(--red);transform:translateY(-3px)}
+.dbx #more26{display:flex;margin:18px auto 0}
+.dbx #more26[hidden],.dbx #tl26 [hidden]{display:none}
+.dbx .nav{gap:6px}
+.dbx .nav a{padding-inline:9px}
+@media(max-width:1199px) and (min-width:821px),(max-width:580px){.dbx .nav{display:flex;flex-wrap:wrap;max-width:none}.dbx .nav a{padding-inline:10px}}
+@media(max-width:950px){#agentRoute{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:570px){#agentRoute{grid-template-columns:repeat(2,1fr)}.dbx #agentRoute button{padding:12px;font-size:15px}.dbx .fields{gap:4px}.dbx .fields .chip{padding-inline:8px}}
+</style>
+</head>
+<body>
+<div class="dbx">
+
+<header class="band hero">
+  <div class="wide">
+    <div>
+    <a class="back" href="/#writing">&larr; Back to Writing</a>
+    <div class="kicker">2026 in review &nbsp; / &nbsp; Looking ahead to 2027</div>
+      <h1>From portals<br>to agents</h1>
+
+      <div class="lede">
+    <p>A year ago, I’d copy my work into a chat window. This year, I started asking AI agents to work directly in the tools I already use.</p>
+      </div>
+    <p class="by">Carlos Barbosa <span>·</span> December 16, 2026</p>
+      <nav class="nav" aria-label="Sections">
+        <a href="#start">2025</a><a href="#releases">2026</a><a href="#agents">Agents</a><a href="#business">Teams</a><a href="#next">2027</a><a href="#governance">Governance</a><a href="#sources">Sources</a>
+      </nav>
+    </div>
+    <figure class="demo" aria-label="An example of a release check">
+      <div class="demoTop"><span>Example &nbsp; / &nbsp; Release check</span>
+        <button type="button" id="run" aria-label="Pause animation"></button>
+        <button type="button" id="again" aria-label="Replay animation"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4v6h6M4 10a8.5 8.5 0 1 1 1 7"/></svg></button>
+      </div>
+      <div class="prompt">Are we on track for Friday?</div>
+      <svg id="heroArt" viewBox="0 0 480 236" role="img" aria-label="An agent checks Jira, GitHub and Slack via MCP. One issue is open, a test failed and the team is working on a fix.">
+        <defs>
+          <pattern id="paper" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1" fill="#41494f"/></pattern>
+          <path id="wire0" d="M110 118 H184 C234 118 205 41 267 41"/>
+          <path id="wire1" d="M110 118 H267"/>
+          <path id="wire2" d="M110 118 H184 C234 118 205 195 267 195"/>
+        </defs>
+        <rect width="480" height="236" fill="url(#paper)"/>
+        <g stroke="#59636e" stroke-width="1.7" fill="none"><use href="#wire0"/><use href="#wire1"/><use href="#wire2"/></g>
+        <g stroke="#ff705c" stroke-width="2.5" fill="none"><use class="trace" href="#wire0"/><use class="trace" href="#wire1"/><use class="trace" href="#wire2"/></g>
+        <g id="packet"><circle r="12" fill="#ff826b" opacity=".2"/><circle r="5.5" fill="#fff3e9" stroke="#ff725e" stroke-width="3"/></g>
+        <circle cx="60" cy="118" r="50" fill="#1c252e" stroke="#58616b"/>
+        <circle id="halo" cx="60" cy="118" r="50" fill="none" stroke="#ff735e" stroke-width="2"/>
+        <g id="star" transform="translate(60 103)" stroke="#ff735e" stroke-width="4.5" stroke-linecap="round">
+          <path d="M-16 0h32M0-16v32M-11-11l22 22M-11 11l22-22"/>
+        </g>
+        <text x="60" y="148" font-size="19" text-anchor="middle" font-weight="600" fill="white">Agent</text>
+        <rect x="128" y="103" width="58" height="30" rx="15" fill="#ff755f"/>
+        <text x="157" y="124" font-size="16" font-weight="700" text-anchor="middle" fill="#14191e">MCP</text>
+        <g class="app" transform="translate(267 10)">
+          <rect width="208" height="62" rx="12"/>
+          <path d="M16 23l8-8 8 8-8 8zM21 23l3 3 5-6" fill="none" stroke="#83adff" stroke-width="2"/>
+          <text x="42" y="29">Jira</text><text class="result" x="16" y="50">1 open issue</text>
+        </g>
+        <g class="app" transform="translate(267 87)">
+          <rect width="208" height="62" rx="12"/>
+          <g fill="none" stroke="#d8cbff" stroke-width="2"><circle cx="19" cy="17" r="3"/><circle cx="19" cy="30" r="3"/><circle cx="30" cy="17" r="3"/><path d="M19 20v7m0 0c0-5 11 0 11-7"/></g>
+          <text x="42" y="29">GitHub</text><text class="result" x="16" y="50">1 failed test</text>
+        </g>
+        <g class="app" transform="translate(267 164)">
+          <rect width="208" height="62" rx="12"/>
+          <path d="M16 19h17M15 26h17M22 14l-3 17M29 14l-3 17" fill="none" stroke="#77dccc" stroke-width="2.4" stroke-linecap="round"/>
+          <text x="42" y="29">Slack</text><text class="result" x="16" y="50">Fix in progress</text>
+        </g>
+      </svg>
+      <figcaption><span id="phase">Draft for review</span><span id="answer">Friday’s release is at risk. The team is working on a fix.</span></figcaption>
+      <div class="demoLine"><i></i></div>
+    </figure>
+  </div>
+</header>
+
+<section class="band">
+  <div class="col">
+    <p>“Are we on track for Friday?” It sounds like a quick question until you have to piece together the answer from three different apps.</p>
+    <p>I’d start in Jira, look through pull requests on GitHub and catch up on Slack. If the ticket still said “in progress” but someone had posted “fixed” in Slack, I’d have to check whether the fix had actually passed its tests.</p>
+    <p>Now I can ask an AI agent to check all three places and draft an update. I still want to see the ticket that’s holding us up. And I want to decide what we tell the team.</p>
+    <p>That’s why I’ve spent so much time this year thinking about the Model Context Protocol (MCP). It gives AI apps a common way to connect to tools and data. I think that will matter more to my work in 2027 than any single model release.</p>
+  </div>
+</section>
+
+
+<section class="band" id="start" style="background:var(--bg)">
+  <div class="col lead">
+    <h2>What we could already do in 2025</h2>
+    <p>By the end of 2025, Claude and ChatGPT could already use tools, build small apps and take on tasks. I still spent a lot of time getting them started. These are the features that first gave me a sense of where things were heading.</p>
+  </div>
+  <div class="wide x25">
+    <div class="ctl">
+      <button class="btn" id="play25" type="button"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 1l11 6-11 6z" fill="currentColor"/></svg><span>Play timeline</span></button>
+      <span class="stat" id="stat25">Choose a date or a feature</span>
+    </div>
+    <div class="axw"><div class="ax" role="group" aria-label="Dated launches, July to December 2025">
+      <div class="nm"><span></span><span style="--lane:var(--ant)"><i style="width:10px;height:10px;border-radius:50%;background:var(--ant)"></i>Claude</span><span><i style="width:10px;height:10px;border-radius:50%;background:var(--oai)"></i>ChatGPT</span></div>
+      <div class="area" id="area25">
+        <div class="tk" id="tk25"></div>
+        <div class="trk" id="trk-ant"></div>
+        <div class="trk" id="trk-oai"></div>
+        <div class="ph" id="ph25"></div>
+      </div>
+    </div></div>
+    <div class="dt" id="dt25" aria-live="polite"></div>
+    <div class="mx" id="mx25" role="group" aria-label="What you could do, by app">
+      <div class="corner"></div>
+      <div class="h"><i style="width:10px;height:10px;border-radius:50%;background:var(--ant)"></i>Claude</div>
+      <div class="h"><i style="width:10px;height:10px;border-radius:50%;background:var(--oai)"></i>ChatGPT</div>
+    </div>
+  </div>
+  <div class="col" style="margin-top:40px">
+    <p>Designers had already seen a version of this shift. Google released <a href="https://blog.google/products-and-platforms/products/gemini/updated-image-editing-model/">Nano Banana</a> in August and <a href="https://blog.google/innovation-and-ai/products/nano-banana-pro/">Nano Banana Pro</a> in November. On December 10, Adobe brought <a href="https://news.adobe.com/news/2025/12/adobe-photoshop-express-acrobat-chatgpt">Photoshop, Express and Acrobat to ChatGPT</a>. You could ask for an edit right where you were discussing the image.</p>
+    <p>Claude Code made the difference especially clear to me. Ask a chatbot to fix a bug and you’d often get a snippet to try. Claude Code could read the project, make the change, run the tests and try again if they failed. By October, <a href="https://techcrunch.com/2025/10/20/anthropic-brings-claude-code-to-the-web/">ten times as many people were using it</a> as in May.</p>
+    <p>Then, on December 9, Anthropic <a href="https://anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation">donated MCP to the Agentic AI Foundation</a>, which it founded with OpenAI and Block under the Linux Foundation. By then, there were more than 10,000 active public MCP servers. ChatGPT, Gemini, Microsoft Copilot, Cursor and VS Code all supported the protocol.</p>
+    <p>For anyone connecting company systems to AI, that was a big deal. A team could build a connection once and use it across several competing products.</p>
+  </div>
+</section>
+
+<section class="band" id="releases" style="background:var(--panel)">
+  <div class="col">
+    <h2>What changed for people in 2026?</h2>
+    <p>Say the launch date on a poster changes the day before it goes out. You need to fix the headline, update three social posts and send the new files to the team. Which part of that job would you hand over?</p>
+    <p>With Google’s <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/">Nano Banana 3</a>, you could replace the headline and keep the layout. Adobe brought Photoshop and Illustrator tools into <a href="https://blog.adobe.com/en/publish/2026/04/28/adobe-for-creativity-connector">Claude</a> and <a href="https://blog.adobe.com/en/publish/2026/08/06/introducing-adobe-chatgpt-create-edit-get-work-done-all-in-chatgpt">ChatGPT</a>, so the conversation about the changes could be where you made them.</p>
+    <p>The same thing was happening away from the desk. If a friend sent you the address for dinner, <a href="https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/">Siri AI</a> could help find it even if you’d forgotten which app it was in.</p>
+  </div>
+  <div class="col" id="agents">
+    <h2>From OpenClaw to personal agents</h2>
+    <p>What struck me about OpenClaw was that you could reach an agent on your own computer with a WhatsApp message. You could give it a job, put your phone away and wait for an update.</p>
+    <p>Peter Steinberger started the project in November 2025 and <a href="https://openclaw.ai/blog/introducing-openclaw">introduced the OpenClaw name on January 29</a>. By early February it had passed <a href="https://www.techtarget.com/it-strategy/feature/OpenClaw-and-Moltbook-explained-The-latest-AI-agent-craze">200,000 stars on GitHub</a>. Two weeks after the name change, Steinberger <a href="https://steipete.me/posts/2026/openclaw">joined OpenAI to work on personal agents</a>.</p>
+    <p>There’s a direct connection to Meta, too. Muse product lead Mona Sarantakos <a href="https://www.lennysnewsletter.com/p/metas-muse-how-we-launched-the-most">described the weekend she spent running OpenClaw on a Raspberry Pi</a>. That experiment helped inspire Muse. The appeal is easy to see. You get the help without having to set up and maintain a computer yourself.</p>
+    <p>By fall, you could text <strong>Instinct</strong> to move a reservation, ask <strong>Muse</strong> for a shopping list based on a saved Reel, or wake up to a briefing from <strong>Claude Duet</strong>.</p>
+    <p>My favorite example comes from <a href="https://openai.com/index/introducing-dots/">OpenAI’s introduction of dots</a>. An early user had forgotten to invoice a publication. His dot caught the omission, prepared the invoice and sent it once he approved. The useful part was noticing he’d forgotten in the first place.</p>
+    <blockquote class="pull">It’s one thing to ask for help with a task. It’s another to trust an agent to notice what you missed.</blockquote>
+  </div>
+  <div class="wide journeys">
+    <h3>Follow the rise of personal agents</h3>
+    <p>Choose an agent to see what people could hand off. Press play to follow all six, or choose “All 51” to explore the full year.</p>
+    <div id="agentRoute"></div>
+  </div>
+  <div class="wide y26" style="background:var(--bg);border-radius:20px;padding:clamp(16px,2.4vw,28px);margin-top:24px">
+    <div class="ctl" role="group" aria-label="Play or filter milestones">
+      <button class="btn" id="play26" type="button"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 1l11 6-11 6z" fill="currentColor"/></svg><span>Play timeline</span></button>
+      <select aria-label="Browse by company or project" id="company26"><option value="all">By company</option></select>
+      <span class="stat" id="stat26">Choose a milestone</span>
+    </div>
+    <div class="fields" role="group" aria-label="Browse by field or topic"><button type="button" class="chip" data-f="all" aria-pressed="true">All 51</button><button type="button" class="chip" data-f="agents" aria-pressed="false">Personal agents</button><button type="button" class="chip" data-f="daily" aria-pressed="false">Everyday life</button><button type="button" class="chip" data-f="design" aria-pressed="false">Design</button><button type="button" class="chip" data-f="social" aria-pressed="false">Social media</button><button type="button" class="chip" data-f="marketing" aria-pressed="false">Marketing</button><button type="button" class="chip" data-f="video" aria-pressed="false">Video</button><button type="button" class="chip" data-f="business" aria-pressed="false">Business</button><button type="button" class="chip" data-f="education" aria-pressed="false">Education</button><button type="button" class="chip" data-f="tech" aria-pressed="false">Engineering &amp; IT</button><button type="button" class="chip" data-f="mcp" aria-pressed="false">MCP</button></div>
+    <div class="showcase">
+      <div id="track26" role="group" aria-label="Choose a milestone"></div>
+      <div id="focus26" aria-live="polite" aria-atomic="true"></div>
+    </div>
+    <h3 class="browse">Explore the milestones</h3>
+    <div id="tl26"></div>
+    <button type="button" class="chip" id="more26" aria-expanded="false" aria-controls="tl26">Show all milestones</button>
+  </div>
+  <div class="col" style="margin-top:40px">
+    <p>For me, the most revealing choice came in December. <a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">You could forward a single thread to your dot</a>. If I want help sorting out a trip, I can send it the booking emails. Why give it the rest of my inbox?</p>
+    <p>That’s the question I’d take back to work. A designer might want an agent to <a href="https://helpx.adobe.com/illustrator/desktop/connect-with-other-apps-and-tools/work-with-illustrator-documents-from-ai-tools.html">organize layers in an Illustrator file</a> and still want to be the person who sends the finished artwork to a client.</p>
+  </div>
+</section>
+
+<section class="band" id="business">
+  <div class="col">
+    <h2>What changed for teams</h2>
+    <p>I spent a good part of 2026 connecting company data to the AI tools people already use. Getting the connection to work was only part of the job. The harder question was whether people could trust the answer.</p>
+    <p>Suppose someone asks, “How many orders are late?” Finance might count from the promised delivery date. Operations might count from the planned ship date. You can give an agent access to both systems and still get two perfectly reasonable answers.</p>
+    <div class="stack3">
+    <div><h3>Dashboards and documents</h3><p>A dashboard can show the late orders, the dates behind the count and which definition the team used. Anyone who questions the number can check it.</p></div>
+    <div><h3>Shared plugins</h3><p>Once the team agrees on a definition, it can put that rule in a plugin alongside the instructions and tools for building the report.</p></div>
+    <div class="base"><h3><span class="mcp">MCP</span> Connecting to the source</h3><p>An MCP server can give the agent a way to look up orders and shipping records. The team can reuse that connection the next time someone asks a different question.</p></div>
+    </div>
+    <p>The part I’d invest in first is getting people to agree on what “late” means. A faster answer won’t help much until they do.</p>
+
+  </div>
+</section>
+
+<section class="band" id="next" style="background:var(--panel)">
+  <div class="col">
+    <h2>Where I think this goes in 2027</h2>
+    <p>My bet is that more companies will let agents work across their systems through MCP. We’ll still use the portals. We’ll just open them less often.</p>
+    <p>AWS and Atlassian already offer MCP servers. GitHub, Notion and Azure have ways for agents to connect, too. What interests me is what happens when we use those connections together.</p>
+    <p>Go back to Friday’s release. Imagine I ask the agent on Monday to keep an eye on it. On Wednesday, it spots a failed test on GitHub, finds the related Jira ticket and checks Slack for an update from the team.</p>
+    <p>By the time I open my laptop, there’s a draft waiting for me. It explains what failed, links to the ticket and tells me when the team plans to run the test again.</p>
+    <p>I’d still open GitHub to look at the failure. I’d be going straight to the thing that needs my attention.</p>
+
+    <blockquote class="pull">I’d happily let an agent draft that update. Would I let it send it to a customer?</blockquote>
+    <p>It’s the same information and the same agent. Change who gets the message, and my answer changes.</p>
+
+  </div>
+</section>
+
+<section class="band" id="governance">
+  <div class="col">
+    <h2>Where I’d draw the line</h2>
+    <p>To check on a release, the agent needs to read a few things. It doesn’t need permission to merge code, close a ticket or send an email. I’d start there.</p>
+    <p>When someone joins a team, we decide which systems they can use, what they can change and who’s responsible for that access. I want the same questions answered for an agent, especially one that keeps working after I sign off.</p>
+    <p>Here’s what I’d look for in the tools we use.</p>
+    <div class="blocks">
+    <div><h3>Identity</h3><p>I want to be able to tell who did what. OpenAI’s Frontier, for example, gives each agent its own identity and permissions.</p></div>
+    <div><h3>Limited access</h3><p>Atlassian’s Rovo MCP server respects existing Atlassian Cloud permissions. On AWS, teams can use IAM policies to limit what an agent can do.</p></div>
+    <div><h3>Human approval</h3><p>I’d let the agent prepare a customer email and show me the recipients and the full message before I decide whether to send it.</p></div>
+    <div><h3>Data checks</h3><p>Claude Enterprise inference hooks let a company check prompts and tool results against its own rules before they reach the model.</p></div>
+    <div><h3>Activity logs</h3><p>If a ticket changes, I want to know which agent changed it and when. Atlassian offers audit logs, and AWS records activity in CloudTrail.</p></div>
+    <div><h3>Approved tools</h3><p>A private plugin catalog lets a team review the tools it makes available and decide who can install them.</p></div>
+    </div>
+    <p>Even a routine task can go wrong. A ticket might contain instructions meant to mislead the agent. That’s one form of prompt injection. Or the agent might simply pick the wrong ticket. Either way, the permissions we gave it help determine how much damage it can do.</p>
+    <p>Pick one task you’d like to hand over. Check each question your team can answer today.</p>
+    <ol class="qs" id="qs">
+      <li><label><input type="checkbox" id="q1"><span><span class="n">1</span>Which identity does the agent use, and how can we tell its actions from a person’s?</span></label></li>
+      <li><label><input type="checkbox" id="q2"><span><span class="n">2</span>What’s the least access it needs for this task?</span></label></li>
+      <li><label><input type="checkbox" id="q3"><span><span class="n">3</span>Which actions need a person’s approval first?</span></label></li>
+      <li><label><input type="checkbox" id="q4"><span><span class="n">4</span>Where can we check what it read and what it changed?</span></label></li>
+      <li><label><input type="checkbox" id="q5"><span><span class="n">5</span>Who approved the connection, and who can turn it off?</span></label></li>
+    </ol>
+    <div class="meter"><span id="qn" role="status">0 of 5 answered</span><span class="bar"><i id="qbar"></i></span></div>
+    <p>Any unchecked box gives you a place to start. Once you have all five answers, try the task on a small scale and check that the limits actually hold.</p>
+  </div>
+</section>
+
+<section class="band" id="closing" style="background:var(--ink);color:var(--bg)">
+  <div class="col">
+    <h2 style="color:var(--bg)">Back to Friday</h2>
+    <p>What I want on Friday morning is a short answer I can check. If a test is still failing, show me the test. If the team has a fix, show me who’s working on it. Then let me decide what to tell the customer.</p>
+    <p>That’s the change I’ll remember from 2026. I used to be the one carrying information from one system to the next. Now I get to choose how much of that job to hand over.</p>
+    <p class="ask">Which task would you trust an agent with first, and where would you want it to stop and ask you?</p>
+  </div>
+</section>
+
+<section class="band" id="sources">
+  <div class="col">
+    <h2>Sources</h2>
+    <h3>Personal agents and everyday tools</h3>
+    <ul>
+      <li><a href="https://blog.google/products-and-platforms/products/gmail/gmail-is-entering-the-gemini-era/">Google · Gmail AI Overviews</a> (Jan 8, 2026)</li>
+      <li><a href="https://openclaw.ai/blog/introducing-openclaw">Open source · OpenClaw</a> (Jan 29, 2026)</li>
+      <li><a href="https://www.aboutamazon.com/news/devices/alexa-plus-available-free-prime-members-us">Amazon · Alexa+ reaches the US nationwide</a> (Feb 4, 2026)</li>
+      <li><a href="https://blog.google/innovation-and-ai/products/gemini-app/android-multi-step-tasks/">Google · Gemini takes on errands on Android</a> (Feb 25, 2026)</li>
+      <li><a href="https://blog.google/innovation-and-ai/technology/ai/nano-banana-2/">Google · Nano Banana 2</a> (Feb 26, 2026)</li>
+      <li><a href="https://blog.google/innovation-and-ai/products/notebooklm/generate-your-own-cinematic-video-overviews-in-notebooklm/">Google · NotebookLM Cinematic Video Overviews</a> (Mar 4, 2026)</li>
+      <li><a href="https://blog.google/products-and-platforms/products/workspace/gemini-workspace-updates-march-2026/">Google · Gemini in Docs, Sheets, Slides and Drive</a> (Mar 10, 2026)</li>
+      <li><a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-ai-ui-design/">Google · Stitch gets a design canvas</a> (Mar 18, 2026)</li>
+      <li><a href="https://www.anthropic.com/news/claude-design-anthropic-labs">Anthropic · Claude Design</a> (Apr 17, 2026)</li>
+      <li><a href="https://blog.adobe.com/en/publish/2026/04/28/adobe-for-creativity-connector">Adobe · Photoshop and Illustrator tools in Claude</a> (Apr 28, 2026)</li>
+      <li><a href="https://blog.adobe.com/en/publish/2026/08/06/introducing-adobe-chatgpt-create-edit-get-work-done-all-in-chatgpt">Adobe · Adobe’s unified plugin for ChatGPT</a> (Aug 6, 2026)</li>
+      <li><a href="https://instinct.com/">Instinct · Personal assistant</a> (August 2026)</li>
+      <li><a href="https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/">Meta · Muse</a> (Sep 8, 2026)</li>
+      <li><a href="https://openai.com/index/introducing-chatgpt-images-2-5/">OpenAI · ChatGPT Images 2.5</a> (Sep 8, 2026)</li>
+      <li><a href="https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/">Apple · Siri AI</a> (Sep 14, 2026)</li>
+      <li><a href="https://openai.com/index/introducing-dots/">OpenAI · ChatGPT dots</a> (Sep 29, 2026)</li>
+      <li><a href="https://claude.com/resources/articles/claude-duet">Anthropic · Claude Duet</a> (Oct 21, 2026)</li>
+      <li><a href="https://www.apple.com/newsroom/2026/10/siri-ai-is-available-in-more-languages-starting-today/">Apple · Siri AI adds five languages</a> (Oct 26, 2026)</li>
+      <li><a href="https://news.adobe.com/news/2026/11/adobe-transforms-creative-cloud-tools">Adobe · Local agents in Creative Cloud</a> (Nov 10, 2026)</li>
+      <li><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/">Google · Nano Banana 3</a> (Dec 8, 2026)</li>
+      <li><a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">OpenAI · Email your dot</a> (Dec 8, 2026)</li>
+      <li><a href="https://blog.adobe.com/en/publish/2026/12/10/adobe-expands-ai-assistant-connectors">Adobe · Adobe tools in Muse and Claude</a> (Dec 10, 2026)</li>
+      <li><a href="https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/">Google · Gemini agent</a> (Dec 14, 2026)</li>
+      <li><a href="https://steipete.me/posts/2026/openclaw">Peter Steinberger on OpenClaw and joining OpenAI</a></li>
+      <li><a href="https://www.lennysnewsletter.com/p/metas-muse-how-we-launched-the-most">Mona Sarantakos on the origins of Muse, Lenny’s Podcast</a></li>
+      <li><a href="https://techcrunch.com/2026/08/24/instincts-powerful-ai-assistant-is-raising-privacy-and-security-concerns/">TechCrunch on early access to Instinct, August 2026</a></li>
+      <li><a href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/">OpenAI on expanding access to dots</a></li>
+      <li><a href="https://www.apple.com/newsroom/2026/06/apple-introduces-siri-ai-a-profoundly-more-capable-and-personal-assistant/">Apple previews Siri AI, June 8</a></li>
+      <li><a href="https://helpx.adobe.com/illustrator/desktop/connect-with-other-apps-and-tools/work-with-illustrator-documents-from-ai-tools.html">Adobe on working with Illustrator beta documents via MCP</a></li>
+      <li><a href="https://blog.google/products-and-platforms/products/gemini/updated-image-editing-model/">Google introduces Nano Banana, August 2025</a></li>
+      <li><a href="https://blog.google/innovation-and-ai/products/nano-banana-pro/">Google introduces Nano Banana Pro, November 2025</a></li>
+      <li><a href="https://news.adobe.com/news/2025/12/adobe-photoshop-express-acrobat-chatgpt">Adobe brings Photoshop, Express and Acrobat to ChatGPT, December 2025</a></li>
+    </ul>
+    <h3>Products and people</h3>
+    <ul>
+      <li><a href="https://techcommunity.microsoft.com/blog/excelblog/agent-mode-in-excel-is-now-generally-available-on-desktop/4457408">Microsoft · Agent Mode in Excel</a> (Jan 27, 2026)</li>
+      <li><a href="https://www.apple.com/newsroom/2026/01/introducing-apple-creator-studio-an-inspiring-collection-of-creative-apps/">Apple · Apple Creator Studio</a> (Jan 28, 2026)</li>
+      <li><a href="https://blog.youtube/news-and-events/reimagine-new-ai-powered-remix-tool-youtube-shorts/">YouTube · Reimagine in YouTube Shorts</a> (Mar 18, 2026)</li>
+      <li><a href="https://www.canva.com/newsroom/news/canva-create-2026-ai/">Canva · Canva AI 2.0</a> (Apr 16, 2026)</li>
+      <li><a href="https://newsroom.tiktok.com/tiktok-world-26-turning-discovery-into-business-growth-with-ai-powered-innovations-vertical-experiences-and-high-impact-brand-solutions?lang=en">TikTok · Creator AI Search in TikTok One</a> (May 13, 2026)</li>
+      <li><a href="https://blog.google/products/ads-commerce/asset-studio-updates/">Google · Asset Studio in Google Ads</a> (May 20, 2026)</li>
+      <li><a href="https://www.figma.com/blog/the-figma-agent-is-here/">Figma · Figma Design Agent</a> (May 20, 2026)</li>
+      <li><a href="https://about.fb.com/news/2026/06/creator-assistant-more-languages-for-ai-translations-on-facebook/">Meta · Facebook Creator Assistant</a> (Jun 4, 2026)</li>
+      <li><a href="https://news.adobe.com/news/2026/06/adobe-unveils-major-expansion">Adobe · Creative Cloud AI Assistants</a> (Jun 18, 2026)</li>
+      <li><a href="https://blog.google/products-and-platforms/products/education/khan-academy-back-to-school/">Google &amp; Khan Academy · Gemini in Khanmigo</a> (Aug 27, 2026)</li>
+      <li><a href="https://www.apple.com/newsroom/2026/10/apple-creator-studio-adds-powerful-new-ai-features-and-even-more-creative-tools/">Apple · MCP for Keynote, Pages and Numbers</a> (Oct 27, 2026)</li>
+      <li><a href="https://www.shopify.com/news/fall-26-edition-merchant">Shopify · Canvas and Sidekick</a> (Oct 28, 2026)</li>
+      <li><a href="https://www.canva.com/newsroom/news/cora-ai-creative-partner/">Canva · Cora in Canva</a> (Dec 8, 2026)</li>
+      <li><a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/">Google · Google Flow agent</a> (Dec 15, 2026)</li>
+    </ul>
+    <h3>Agents, platforms and standards</h3>
+    <ul>
+      <li><a href="https://anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation">Anthropic: Donating MCP and establishing the Agentic AI Foundation</a> (Dec 9, 2025)</li>
+      <li><a href="https://openai.com/index/introducing-apps-in-chatgpt/">OpenAI: Introducing apps in ChatGPT</a> (Oct 6, 2025)</li>
+      <li><a href="https://venturebeat.com/dev/openai-adds-powerful-but-dangerous-support-for-mcp-in-chatgpt-dev-mode">VentureBeat: OpenAI adds full MCP support in ChatGPT developer mode</a> (Sep 11, 2025)</li>
+      <li><a href="https://openai.com/index/introducing-chatgpt-agent/">OpenAI: Introducing ChatGPT agent</a> (Jul 17, 2025)</li>
+      <li><a href="https://techcrunch.com/2025/10/20/anthropic-brings-claude-code-to-the-web/">TechCrunch: Anthropic brings Claude Code to the web</a> (Oct 20, 2025)</li>
+      <li><a href="https://claude.com/resources/articles/skills">Claude: Introducing Skills</a> (Oct 16, 2025)</li>
+      <li><a href="https://openai.com/index/introducing-openai-frontier/">OpenAI: Introducing OpenAI Frontier</a> (Feb 5, 2026)</li>
+      <li><a href="https://www.atlassian.com/blog/rovo/atlassian-rovo-mcp-ga">Atlassian: Rovo MCP server generally available</a> (Feb 4, 2026)</li>
+      <li><a href="https://claude.com/blog/cowork-plugins-across-enterprise">Claude: Cowork and plugins across the enterprise</a> (Feb 24, 2026)</li>
+      <li><a href="https://www.techtarget.com/it-strategy/feature/OpenClaw-and-Moltbook-explained-The-latest-AI-agent-craze">TechTarget: OpenClaw and Moltbook explained</a> (Mar 23, 2026)</li>
+      <li><a href="https://aws.amazon.com/about-aws/whats-new/2026/05/aws-mcp-server/">AWS: The AWS MCP Server is now generally available</a> (May 6, 2026)</li>
+      <li><a href="https://claude.com/blog/bringing-mcp-2026-07-28-to-claude">Claude: Bringing MCP 2026-07-28 to Claude</a> (Jul 28, 2026)</li>
+      <li><a href="https://claude.com/blog/claude-enterprise-inference-hooks">Claude: Inference hooks for Claude Enterprise</a> (Aug 5, 2026) and <a href="https://claude.com/changelog/inference-hooks-out-of-beta">out of beta</a> (Oct 20, 2026)</li>
+      <li><a href="https://claude.com/resources/articles/interactive-connectors-full-tool">Anthropic: Open your apps in Claude</a> (Nov 10, 2026)</li>
+      <li><a href="https://noder.ai/insights/claude-releases-2026/">Noder: Every Claude release in 2026</a></li>
+      <li><a href="https://github.com/jqueryscript/anthropic-claude-timeline">Anthropic Claude timeline on GitHub</a> (updated Sep 23, 2026)</li>
+      <li><a href="https://www.scriptbyai.com/timeline-of-chatgpt/">ScriptByAI: ChatGPT timeline</a></li>
+      <li><a href="https://www.scriptbyai.com/codex-timeline/">ScriptByAI: Codex timeline</a></li>
+    </ul>
+  </div>
+</section>
+
+</div>
+<script>
+{
+const $ = s => document.querySelector(s);
+const $$ = s => [...document.querySelectorAll(s)];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const day = iso => { const p = iso.split('-').map(Number); return Date.UTC(p[0], p[1] - 1, p[2]); };
+const playIcon = '<svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 1l11 6-11 6z" fill="currentColor"/></svg>';
+const pauseIcon = '<svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 1h3.5v12H2zM8.5 1H12v12H8.5z" fill="currentColor"/></svg>';
+const setBtn = (b, on, label) => { b.innerHTML = (on ? pauseIcon : playIcon) + '<span>' + label + '</span>'; };
+
+const motion = matchMedia('(prefers-reduced-motion: reduce)');
+const demo = $('.demo'), run = $('#run'), again = $('#again');
+const apps = $$('.app'), routes = apps.map((a,i)=>$('#wire'+i)), traces = $$('.trace');
+const lengths = routes.map(p=>p.getTotalLength());
+const packet=$('#packet'), halo=$('#halo'), star=$('#star');
+apps.forEach(a=>a.insertAdjacentHTML('beforeend','<g class="ok"><circle cx="184" cy="23" r="11" fill="#a5e5cd"/><path d="M179 23l3 3 7-7" stroke="#16282a" stroke-width="2.3" fill="none"/></g><text class="pending" x="16" y="50">Waiting</text>'));
+apps[1].classList.add('warning');
+apps[1].querySelector('.ok').innerHTML='<circle cx="184" cy="23" r="11" fill="#ffbd76"/><path d="M184 17v7m0 4v.2" stroke="#352219" stroke-linecap="round" stroke-width="2.6"/>';
+const phases=[
+ ['01 / Jira','Checking for open issues…'],
+ ['02 / GitHub','Checking the latest test results…'],
+ ['03 / Slack','Looking for an update from the team…'],
+ ['Draft for review','Friday’s release is at risk. The team is working on a fix.']
+];
+let duration=12900, elapsed=reduce?duration:0, playing=!reduce, visible=false, frame, last=0, prior=-1;
+const clamp=x=>Math.min(1,Math.max(x,0));
+function paint(){
+ const step=Math.min(3,Math.floor(elapsed/2800)), u=(elapsed%2800)/2800;
+ const travel=clamp(u/.39), back=clamp((u-.52)/.40);
+ const ease=x=>.5-.5*Math.cos(Math.PI*x);
+ const at=ease(travel)-ease(back);
+ if(step!==prior){
+   prior=step;
+   $('#phase').textContent=phases[step][0]; $('#answer').textContent=phases[step][1];
+   if(!motion.matches) demo.querySelector('figcaption').animate([{transform:'translateY(5px)',opacity:.5}, {transform:'none',opacity:1}],{duration:320});
+ }
+ apps.forEach((app,i)=>{
+   const active=step===i, done=i<step || active&&u>=.51;
+   app.classList.toggle('current',active&&!done);
+   app.classList.toggle('done',done);
+   const status=app.querySelector('.pending'), message=active?'Checking…':'Waiting';
+   if(status.textContent!==message)status.textContent=message;
+   traces[i].style.strokeDasharray=lengths[i];
+   traces[i].style.strokeDashoffset=lengths[i]*(1-(active?ease(travel):done?1:0));
+   traces[i].style.opacity=active?1:done?.5:0;
+ });
+ packet.style.opacity=step===3?0:1;
+ if(step<3){
+  const pt=routes[step].getPointAtLength(at*lengths[step]);
+  packet.setAttribute('transform','translate('+pt.x+' '+pt.y+')');
+ }
+ star.setAttribute('transform','translate(60 103) rotate('+(step<3?90*ease(u):0)+')');
+ halo.setAttribute('r',50+11*u);halo.style.opacity=step===3?0:1-u;
+ $('.demoLine i').style.transform='scaleX('+elapsed/duration+')';
+}
+function tick(now){
+ elapsed+=last?Math.min(70,now-last):0; last=now;
+ if(elapsed>=duration)elapsed=0;
+ paint(); frame=requestAnimationFrame(tick);
+}
+function sync(){
+ cancelAnimationFrame(frame);last=0;
+ run.innerHTML=playing?pauseIcon:playIcon;
+ run.setAttribute('aria-label',playing?'Pause animation':'Play animation');
+ if(visible&&playing&&!document.hidden) frame=requestAnimationFrame(tick);
+}
+run.onclick=()=>{if(elapsed>=duration)elapsed=0;playing=!playing;sync()};
+again.onclick=()=>{elapsed=0;playing=true;paint();sync()};
+motion.addEventListener('change',()=>{if(motion.matches){playing=false;elapsed=duration;paint();sync()}});
+new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;sync()}).observe(demo);
+document.addEventListener('visibilitychange',sync);
+paint();sync();
+
+/* 2025 explorer */
+const S = {
+  dev: ['VentureBeat: OpenAI adds MCP support in ChatGPT developer mode', 'https://venturebeat.com/dev/openai-adds-powerful-but-dangerous-support-for-mcp-in-chatgpt-dev-mode'],
+  apps: ['OpenAI: Introducing apps in ChatGPT', 'https://openai.com/index/introducing-apps-in-chatgpt/'],
+  agent: ['OpenAI: Introducing ChatGPT agent', 'https://openai.com/index/introducing-chatgpt-agent/'],
+  code: ['TechCrunch: Anthropic brings Claude Code to the web', 'https://techcrunch.com/2025/10/20/anthropic-brings-claude-code-to-the-web/'],
+  skills: ['Claude: Introducing Skills', 'https://claude.com/resources/articles/skills'],
+  mcp: ['Anthropic: Donating MCP and establishing the Agentic AI Foundation', 'https://anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation']
+};
+const CAPS = ['Connected tools', 'Apps inside the chat', 'Reusable know-how', 'Delegating tasks'];
+const A25 = [
+  {k:'c0', lane:'ant', cap:0, name:'MCP connectors', line:'Access to tools and data from Claude Desktop', mcp:1, src:S.mcp,
+   facts:['Claude Desktop could already reach outside tools and data through MCP connectors.', 'Local MCP servers let it work with tools running on your own machine.']},
+  {k:'o0', lane:'oai', cap:0, name:'Developer mode', line:'Tools that could make changes from chat', iso:'2025-09-10', mcp:1, src:S.dev,
+   facts:['In developer mode, users could connect ChatGPT to their own remote MCP servers.', 'A Stripe tool, for example, could create an invoice after the user confirmed the action.']},
+  {k:'c1', lane:'ant', cap:1, name:'Artifacts', line:'Small apps and documents built in the conversation',
+   facts:['You could ask Claude to build a small app or draft a document, then refine it in the same conversation.']},
+  {k:'o1', lane:'oai', cap:1, name:'Apps in ChatGPT', line:'Use apps without leaving the chat', iso:'2025-10-06', up:1, mcp:1, src:S.apps,
+   facts:['Early partners included Canva, Figma, Spotify and Zillow.', 'Developers could use the MCP-based Apps SDK to specify what the app did and what users saw in the chat.']},
+  {k:'c2', lane:'ant', cap:2, name:'Skills', line:'Packaged instructions and code, loaded only when needed', iso:'2025-10-16', src:S.skills,
+   facts:['A skill bundles instructions, scripts and resources in a folder.', 'Claude could load a skill when it needed to follow a brand guide or work with a spreadsheet.', 'The same format worked in the Claude apps, Claude Code and the API.']},
+  {k:'o2', lane:'oai', cap:2, name:'Custom GPTs', line:'Saved instructions for recurring tasks',
+   facts:['Saved instructions shaped how ChatGPT worked for a given task or project.']},
+  {k:'c3', lane:'ant', cap:3, name:'Claude Code on the web', line:'Run coding tasks from a browser', iso:'2025-10-20', up:1, src:S.code,
+   facts:['From a browser, developers could create and manage several coding agents at once.', 'It opened to Pro and Max subscribers through the Code tab on claude.ai and the Claude iOS app.']},
+  {k:'o3', lane:'oai', cap:3, name:'ChatGPT agent', line:'Research and tasks on the web', iso:'2025-07-17', src:S.agent,
+   facts:['ChatGPT agent combined the web browsing features of Operator with deep research.', 'You could ask it to compare options on several websites and put the results in a spreadsheet.', 'OpenAI initially disabled memory for the agent to reduce the risk of prompt injection.']}
+];
+const LANE = {ant:['Claude','var(--ant)'], oai:['ChatGPT','var(--oai)'], eco:['Ecosystem','var(--eco)']};
+const R0 = day('2025-07-01'), R1 = day('2025-12-31');
+const pct = iso => ((day(iso) - R0) / (R1 - R0) * 100).toFixed(2);
+const fmt = iso => { const p = iso.split('-').map(Number); return MON[p[1] - 1] + ' ' + p[2]; };
+
+const tk = $('#tk25');
+tk.innerHTML = [7,8,9,10,11,12].map(m => '<span style="left:' + pct('2025-' + String(m).padStart(2,'0') + '-01') + '%">' + MON[m - 1] + '</span>').join('');
+['ant','oai'].forEach(l => {
+  $('#trk-' + l).innerHTML = A25.filter(a => a.lane === l && a.iso).map(a =>
+    '<button class="dot' + (a.up ? ' up' : '') + '" type="button" data-k="' + a.k + '" style="left:' + pct(a.iso) + '%;--lane:' + LANE[l][1] + '" aria-label="' + esc(a.name + ', ' + fmt(a.iso) + ', 2025') + '"><b>' + fmt(a.iso) + '</b></button>').join('');
+});
+const mx = $('#mx25');
+mx.insertAdjacentHTML('beforeend', CAPS.map((c, i) => '<div class="cap">' + esc(c) + '</div>' + ['ant','oai'].map(l => {
+  const a = A25.find(x => x.cap === i && x.lane === l);
+  return '<button class="cell" type="button" data-k="' + a.k + '" aria-pressed="false" style="--lane:' + LANE[l][1] + '"><strong>' + esc(a.name) + (a.mcp ? ' <span class="mcp">MCP</span>' : '') + '</strong><span>' + esc(a.line) + '</span><em>' + (a.iso ? fmt(a.iso) + ', 2025' : 'By the end of 2025') + '</em></button>';
+}).join('')).join(''));
+
+const dt = $('#dt25'), ph = $('#ph25');
+let cur25 = null;
+const show25 = k => {
+  const a = A25.find(x => x.k === k); if (!a) return;
+  cur25 = k;
+  $$('.dot').forEach(d => d.classList.toggle('on', d.dataset.k === k));
+  $$('.cell').forEach(c => c.setAttribute('aria-pressed', String(c.dataset.k === k)));
+  dt.style.setProperty('--lane', LANE[a.lane][1]);
+  dt.innerHTML = '<p class="meta"><span class="who">' + LANE[a.lane][0] + '</span><span>' + esc(CAPS[a.cap]) + '</span><span>' + (a.iso ? fmt(a.iso) + ', 2025' : 'By the end of 2025') + '</span>' + (a.mcp ? '<span class="mcp">MCP</span>' : '') + '</p>' +
+    '<h3>' + esc(a.name) + '</h3><ul>' + a.facts.map(f => '<li>' + esc(f) + '</li>').join('') + '</ul>' +
+    (a.src ? '<p class="src">Source: <a href="' + esc(a.src[1]) + '" target="_blank" rel="noopener">' + esc(a.src[0]) + '</a></p>' : '');
+  dt.classList.remove('in'); void dt.offsetWidth; dt.classList.add('in');
+  if (a.iso) { ph.style.left = pct(a.iso) + '%'; ph.style.opacity = '1'; } else { ph.style.opacity = '0'; }
+};
+const seq25 = A25.filter(a => a.iso).sort((a, b) => day(a.iso) - day(b.iso)).map(a => a.k);
+const b25 = $('#play25'), st25 = $('#stat25');
+function arrows(btn,year,prev,next){
+ btn.insertAdjacentHTML('afterend',['Previous','Next'].map((t,i)=>'<button class="arr" id="a'+year+i+'" type="button" aria-label="'+t+' milestone in 20'+year+'"><svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2"><path d="'+(i?'M6 3l6 6-6 6':'M12 3l-6 6 6 6')+'"/></svg></button>').join(''));
+ $('#a'+year+0).onclick=prev; $('#a'+year+1).onclick=next;
+}
+function player(btn,wrap,label,sequence,show,reset){
+ let timer, active=false, started=false, finished=false, index=0;
+ function pause(){
+  clearTimeout(timer);active=false;
+  setBtn(btn,false,finished?'Replay':started?'Resume':label);
+  wrap.classList.remove('playing');
+ }
+ function render(){
+  const seq=sequence();
+  show(seq[index],index,seq.length);
+  if(active)timer=setTimeout(()=>{
+    if(index>=seq.length-1){finished=true;pause();return}
+    index++;render()
+  },yearDuration(seq[index]));
+ }
+ function yearDuration(k){
+   const item=[...A25,...A26].find(a=>a.k===k);
+   return Math.max(6500, (item.facts.join(' ').split(/\s+/).length+7)*280);
+ }
+ function move(delta){
+  const n=sequence().length;
+  index=(index+delta+n)%n;finished=false;started=true;pause();render()
+ }
+ arrows(btn,btn.id.slice(-2),()=>move(-1),()=>move(1));
+ btn.onclick=()=>{
+  if(active){pause();return}
+  if(finished)index=0;
+  finished=false;active=true;started=true;
+  setBtn(btn,true,'Pause');wrap.classList.add('playing');render();
+ };
+ new IntersectionObserver(([e])=>{if(!e.isIntersecting&&active)pause()}).observe(btn===b25?wrap:$('.y26 .ctl'));
+ document.addEventListener('visibilitychange',()=>{if(document.hidden&&active)pause()});
+ return {select(k){index=Math.max(0,sequence().indexOf(k));finished=false;started=false;pause();reset(k)},pause};
+}
+const step25=k=>{
+ show25(k);
+ const idx=seq25.indexOf(k);
+ st25.textContent=idx<0?'Available by year end':(idx+1)+' of '+seq25.length+' launches';
+ $$('.dot,.smallDates button').forEach(d=>d.setAttribute('aria-pressed',String(d.dataset.k===k)));
+};
+$('.axw').insertAdjacentHTML('beforebegin','<div class="smallDates" role="group" aria-label="Launch dates">'+seq25.map(k=>{
+ const a=A25.find(x=>x.k===k);
+ return '<button data-k="'+k+'" style="--lane:'+LANE[a.lane][1]+'" aria-label="'+esc(a.name+' '+fmt(a.iso))+'">'+fmt(a.iso)+'</button>'
+}).join('')+'</div>');
+const player25=player(b25,$('.x25 .ctl'),'Play timeline',()=>seq25,step25,step25);
+$('.x25').addEventListener('click', e => {
+ const t=e.target.closest('[data-k]'); if(!t)return;
+ player25.select(t.dataset.k);
+ if(t.matches('.cell')&&dt.getBoundingClientRect().top<0)dt.scrollIntoView({behavior:motion.matches?'instant':'smooth',block:'start'});
+});
+dt.addEventListener('focusin',player25.pause);
+step25(seq25[0]);
+/* 2026 timeline */
+const T = {
+  noder: ['Noder: Every Claude release in 2026', 'https://noder.ai/insights/claude-releases-2026/'],
+  codex: ['ScriptByAI: Codex timeline', 'https://www.scriptbyai.com/codex-timeline/'],
+  gpt: ['ScriptByAI: ChatGPT timeline', 'https://www.scriptbyai.com/timeline-of-chatgpt/'],
+  rovo: ['Atlassian: Rovo MCP server generally available', 'https://www.atlassian.com/blog/rovo/atlassian-rovo-mcp-ga'],
+  frontier: ['OpenAI: Introducing OpenAI Frontier', 'https://openai.com/index/introducing-openai-frontier/'],
+  claw: ['TechTarget: OpenClaw and Moltbook explained', 'https://www.techtarget.com/it-strategy/feature/OpenClaw-and-Moltbook-explained-The-latest-AI-agent-craze'],
+  plugins: ['Claude: Cowork and plugins across the enterprise', 'https://claude.com/blog/cowork-plugins-across-enterprise'],
+  aws: ['AWS: The AWS MCP Server is now generally available', 'https://aws.amazon.com/about-aws/whats-new/2026/05/aws-mcp-server/'],
+  spec: ['Claude: Bringing MCP 2026-07-28 to Claude', 'https://claude.com/blog/bringing-mcp-2026-07-28-to-claude'],
+  hooks: ['Claude: Inference hooks for Claude Enterprise', 'https://claude.com/blog/claude-enterprise-inference-hooks']
+};
+const A26 = [
+  {k:'cowork-preview', lane:'ant', who:'Anthropic', m:1, d:12, title:'Cowork research preview', line:'Claude works on files in a folder you choose', src:T.noder,
+   facts:['Cowork could work through a task in an isolated virtual machine using files from the folder you shared.', 'The preview opened to Max users on macOS. Pro users followed on January 16.']},
+  {k:'codex-app', lane:'oai', who:'OpenAI', m:2, d:2, title:'Codex desktop app', line:'Run several coding tasks at once', src:T.codex,
+   facts:['The macOS app let developers run agents side by side, each in a separate copy of the code.', 'They could review changes and return to earlier sessions in the same app.']},
+  {k:'rovo', lane:'eco', who:'Atlassian', m:2, d:4, title:'Rovo MCP Server', line:'Connected agents can search and update Jira and Confluence', mcp:1, src:T.rovo,
+   facts:['Atlassian made its server generally available for tools including ChatGPT, Claude, Cursor and VS Code.', 'An agent could write a Confluence page and create related issues in Jira.']},
+  {k:'frontier', lane:'oai', who:'OpenAI', m:2, d:5, title:'Frontier', line:'Enterprise agents, each with its own identity and permissions', src:T.frontier,
+   facts:['Companies could use Frontier to build and manage agents and decide what each one could access.', 'The first customers included HP, Intuit, Oracle and Uber.']},
+  {k:'cowork-plugins', lane:'ant', who:'Anthropic', m:2, d:24, title:'Cowork plugins', line:'Private plugin marketplaces for companies', mcp:1, src:T.plugins,
+   facts:['Teams could combine skills, commands and MCP connectors in a plugin for a particular role.', 'Admins could choose who received each plugin and install it automatically.']},
+  {k:'codex-plugins', lane:'oai', who:'OpenAI', m:3, d:25, title:'Codex plugins', line:'Bundle skills, integrations and MCP settings', mcp:1, src:T.codex,
+   facts:['Teams could share the same setup across the Codex app, the command line and the editor extension.']},
+  {k:'cowork-ga', lane:'ant', who:'Anthropic', m:4, d:9, title:'Cowork leaves preview', line:'Available on macOS and Windows', src:T.noder,
+   facts:['Anthropic made Cowork generally available on both desktop platforms less than three months after the preview began.']},
+  {k:'aws', lane:'eco', who:'AWS', m:5, d:6, title:'AWS MCP Server', line:'One connection to AWS APIs', mcp:1, src:T.aws,
+   facts:['The server supported file uploads and tasks that took longer to complete.', 'Agents could run Python in an isolated environment for tasks with several steps.', 'AWS charged for the resources the agent used.']},
+  {k:'codex-chatgpt', lane:'oai', who:'OpenAI', m:7, d:9, title:'Codex in ChatGPT', line:'Coding tools inside the ChatGPT desktop app', src:T.codex,
+   facts:['OpenAI added GPT-5.6 models to Codex the same day.', 'The update also changed how Codex edited files, reviewed code and used a computer.']},
+  {k:'spec', lane:'eco', who:'MCP', m:7, d:28, title:'MCP specification update', line:'A simpler way to run MCP servers', mcp:1, src:T.spec,
+   facts:['The new protocol let servers handle requests independently, making them easier to run on serverless platforms.', 'Two extensions covered interactive apps and tasks that could keep running after the initial request.']},
+  {k:'hooks', lane:'ant', who:'Anthropic', m:8, d:5, title:'Inference hooks', line:'A company’s security server checks prompts and tool results', mcp:1, src:T.hooks,
+   facts:['Claude could wait for a company’s security server to allow or block a request before processing it.', 'That check applied across chat, Claude Code and Cowork, including data from connected tools.']},
+  {k:'one-claude', lane:'ant', who:'Anthropic', m:9, d:16, title:'Cowork and chat become one', line:'Claude Docs and Slides in beta', src:T.noder,
+   facts:['A conversation could turn into a task with several steps without switching modes.', 'The rollout began with Pro, Max and Ultra, followed by Enterprise in October and Team in November.']},
+  {k:'apps-beside', lane:'ant', who:'Anthropic', m:11, d:10, title:'Apps beside the conversation', line:'Work in a connected app while chatting with Claude', mcp:1, src:['Anthropic: Open your apps in Claude','https://claude.com/resources/articles/interactive-connectors-full-tool'],
+   facts:['You could open a Confluence page next to the chat, ask Claude to edit it and review the changes as they appeared.', 'The rollout covered the web and desktop apps.']},
+  {k:'one-chatgpt', lane:'oai', who:'OpenAI', m:12, d:14, title:'Chat and Work merge', line:'Questions and longer tasks in one conversation', src:T.gpt,
+   facts:['OpenAI began combining the Chat and Work tabs on the web, desktop and mobile for Plus, Pro and Business users.', 'On the Mac, Skydive also began rolling out. With permission, it could control apps and pause for review before sending a message.']}
+];
+A26.push(...[
+  {
+    "k": "excel",
+    "m": 1,
+    "d": 27,
+    "who": "Microsoft",
+    "topics": [
+      "business"
+    ],
+    "title": "Agent Mode in Excel",
+    "line": "Finance teams could build a budget and check the formulas in the same workbook.",
+    "facts": [
+      "An analyst could ask Copilot to repair a formula, create a PivotTable and chart the results.",
+      "Microsoft released Agent Mode for Windows and began bringing it to Mac users over the following days."
+    ],
+    "src": [
+      "Microsoft · Agent Mode in Excel",
+      "https://techcommunity.microsoft.com/blog/excelblog/agent-mode-in-excel-is-now-generally-available-on-desktop/4457408"
+    ],
+    "stage": "",
+    "mcp": 0,
+    "lane": "eco"
+  },
+  {
+    "k": "creator-studio",
+    "m": 1,
+    "d": 28,
+    "who": "Apple",
+    "topics": [
+      "video",
+      "social"
+    ],
+    "title": "Apple Creator Studio",
+    "line": "Video editors could find a quote by typing a few words they remembered.",
+    "facts": [
+      "Final Cut Pro could search interview transcripts for exact phrases or related wording on Mac and iPad.",
+      "For a cut set to music, Beat Detection marked the rhythm on the timeline so editors could line up the shots."
+    ],
+    "src": [
+      "Apple · Apple Creator Studio",
+      "https://www.apple.com/newsroom/2026/01/introducing-apple-creator-studio-an-inspiring-collection-of-creative-apps/"
+    ],
+    "stage": "",
+    "mcp": 0,
+    "lane": "eco"
+  },
+  {
+    "k": "shorts",
+    "m": 3,
+    "d": 18,
+    "who": "YouTube",
+    "topics": [
+      "social",
+      "video"
+    ],
+    "title": "Reimagine in YouTube Shorts",
+    "line": "Creators could turn one frame from a Short into an eight-second remix.",
+    "facts": [
+      "On eligible Shorts, creators could add a prompt and up to two reference photos to generate a clip with sound.",
+      "Each remix linked back to the original Short, giving viewers a way to find the creator who inspired it."
+    ],
+    "src": [
+      "YouTube · Reimagine in YouTube Shorts",
+      "https://blog.youtube/news-and-events/reimagine-new-ai-powered-remix-tool-youtube-shorts/"
+    ],
+    "stage": "",
+    "mcp": 0,
+    "lane": "eco"
+  },
+  {
+    "k": "canva-2",
+    "m": 4,
+    "d": 16,
+    "who": "Canva",
+    "topics": [
+      "design",
+      "marketing",
+      "social"
+    ],
+    "title": "Canva AI 2.0",
+    "line": "A campaign brief could become a layout a designer could still edit.",
+    "facts": [
+      "The preview kept text, images and other elements on separate layers.",
+      "If the headline changed after review, the designer could replace it and keep the rest of the layout intact."
+    ],
+    "src": [
+      "Canva · Canva AI 2.0",
+      "https://www.canva.com/newsroom/news/canva-create-2026-ai/"
+    ],
+    "stage": "Research preview",
+    "mcp": 0,
+    "lane": "eco"
+  },
+  {
+    "k": "creator-search",
+    "m": 5,
+    "d": 13,
+    "who": "TikTok",
+    "topics": [
+      "marketing",
+      "social"
+    ],
+    "title": "Creator AI Search in TikTok One",
+    "line": "A brand could start its search for creators with the campaign brief.",
+    "facts": [
+      "TikTok announced a tool that compares the brief with creator profiles and suggests potential partners.",
+      "A social media manager could then watch their recent posts and decide whose style fits the campaign."
+    ],
+    "src": [
+      "TikTok · Creator AI Search in TikTok One",
+      "https://newsroom.tiktok.com/tiktok-world-26-turning-discovery-into-business-growth-with-ai-powered-innovations-vertical-experiences-and-high-impact-brand-solutions?lang=en"
+    ],
+    "stage": "Announcement",
+    "mcp": 0,
+    "lane": "eco"
+  },
+  {
+    "k": "ads-studio",
+    "m": 5,
+    "d": 20,
+    "who": "Google",
+    "topics": [
+      "marketing",
+      "design"
+    ],
+    "title": "Asset Studio in Google Ads",
+    "line": "Marketers could use one brief to explore several versions of an ad.",
+    "facts": [
+      "Google announced tools that use a brand’s website, guidelines and goals to suggest creative directions.",
+      "The update included an option to test two versions against each other. Google scheduled the English rollout for the summer."
+    ],
+    "src": [
+      "Google · Asset Studio in Google Ads",
+      "https://blog.google/products/ads-commerce/asset-studio-updates/"
+    ],
+    "stage": "Announcement",
+    "mcp": 0,
+    "lane": "eco"
+  },
+  {
+    "k": "figma-agent",
+    "m": 5,
+    "d": 20,
+    "who": "Figma",
+    "topics": [
+      "design"
+    ],
+    "title": "Figma Design Agent",
+    "line": "Product designers could try several versions of a screen using their own components.",
+    "facts": [
+      "Designers could point the agent to a specific library and compare layouts on the canvas.",
+      "After a review, the agent could apply the same change across multiple screens. Figma opened the beta gradually to eligible teams."
+    ],
+    "src": [
+      "Figma · Figma Design Agent",
+      "https://www.figma.com/blog/the-figma-agent-is-here/"
+    ],
+    "stage": "Beta",
+    "mcp": 0,
+    "lane": "eco"
+  },
+  {
+    "k": "reels",
+    "m": 6,
+    "d": 4,
+    "who": "Meta",
+    "topics": [
+      "social",
+      "marketing"
+    ],
+    "title": "Facebook Creator Assistant",
+    "line": "A creator could ask why one Reel reached more people than the others.",
+    "facts": [
+      "The assistant drew on the creator’s own Facebook data to suggest what to try next. It began rolling out in the US, Canada and India.",
+      "In the same update, Meta reported that more than 500 million people watched AI-translated videos on Facebook each week."
+    ],
+    "src": [
+      "Meta · Facebook Creator Assistant",
+      "https://about.fb.com/news/2026/06/creator-assistant-more-languages-for-ai-translations-on-facebook/"
+    ],
+    "stage": "Rollout",
+    "mcp": 0,
+    "lane": "eco"
+  },
+  {
+    "k": "adobe",
+    "m": 6,
+    "d": 18,
+    "who": "Adobe",
+    "topics": [
+      "design",
+      "video",
+      "social"
+    ],
+    "title": "Creative Cloud AI Assistants",
+    "line": "Designers and editors could hand off repetitive work in Photoshop and Premiere.",
+    "facts": [
+      "In Photoshop, a designer could resize a campaign image for several platforms, then adjust each version.",
+      "In Premiere, an editor could ask the assistant to organize footage, rename clips and mark interview questions."
+    ],
+    "src": [
+      "Adobe · Creative Cloud AI Assistants",
+      "https://news.adobe.com/news/2026/06/adobe-unveils-major-expansion"
+    ],
+    "stage": "Public beta",
+    "mcp": 0,
+    "lane": "eco"
+  },
+  {
+    "k": "khan",
+    "m": 8,
+    "d": 27,
+    "who": "Google & Khan Academy",
+    "topics": [
+      "education"
+    ],
+    "title": "Gemini in Khanmigo",
+    "line": "Teachers could review and edit practice questions before assigning them.",
+    "facts": [
+      "A teacher could adapt a set of questions for a particular class and check each one before students saw it.",
+      "Students could explore math and science concepts with diagrams that changed as they worked through a problem."
+    ],
+    "src": [
+      "Google & Khan Academy · Gemini in Khanmigo",
+      "https://blog.google/products-and-platforms/products/education/khan-academy-back-to-school/"
+    ],
+    "stage": "Classroom update",
+    "mcp": 0,
+    "lane": "eco"
+  },
+  {
+    "k": "iwork",
+    "m": 10,
+    "d": 27,
+    "who": "Apple",
+    "topics": [
+      "business",
+      "marketing"
+    ],
+    "title": "MCP for Keynote, Pages and Numbers",
+    "line": "Apple announced a way for agents to edit slides, reports and spreadsheets on a Mac.",
+    "facts": [
+      "Imagine a sales team updating a forecast in Numbers and asking an agent to revise the corresponding slide in Keynote.",
+      "Apple announced the update for November. MCP support requires macOS 27 or later."
+    ],
+    "src": [
+      "Apple · MCP for Keynote, Pages and Numbers",
+      "https://www.apple.com/newsroom/2026/10/apple-creator-studio-adds-powerful-new-ai-features-and-even-more-creative-tools/"
+    ],
+    "stage": "Announcement",
+    "mcp": 1,
+    "lane": "eco"
+  },
+  {
+    "k": "store",
+    "m": 10,
+    "d": 28,
+    "who": "Shopify",
+    "topics": [
+      "business",
+      "design",
+      "marketing"
+    ],
+    "title": "Canvas and Sidekick",
+    "line": "Store owners could see their storefront pages together while planning a redesign.",
+    "facts": [
+      "A merchant could ask Sidekick to rethink the homepage for a seasonal campaign using the store’s existing theme.",
+      "With the pages side by side, the merchant could check how the new look carried through to product pages."
+    ],
+    "src": [
+      "Shopify · Canvas and Sidekick",
+      "https://www.shopify.com/news/fall-26-edition-merchant"
+    ],
+    "stage": "Early access",
+    "mcp": 0,
+    "lane": "eco"
+  },
+  {
+    "k": "cora",
+    "m": 12,
+    "d": 8,
+    "who": "Canva",
+    "topics": [
+      "design",
+      "marketing",
+      "social"
+    ],
+    "title": "Cora in Canva",
+    "line": "Teams could turn one launch brief into a deck, social posts and a one-page summary.",
+    "facts": [
+      "In Canva’s example, a marketing team gave Cora the brief and the Slack conversation behind it.",
+      "Cora built the materials together in one editable project, checking in with the team along the way."
+    ],
+    "src": [
+      "Canva · Cora in Canva",
+      "https://www.canva.com/newsroom/news/cora-ai-creative-partner/"
+    ],
+    "stage": "Rollout",
+    "mcp": 0,
+    "lane": "eco"
+  },
+  {
+    "k": "flow",
+    "m": 12,
+    "d": 15,
+    "who": "Google",
+    "topics": [
+      "video",
+      "marketing"
+    ],
+    "title": "Google Flow agent",
+    "line": "Filmmakers could plan a sequence of shots and work on the visuals, narration and music together.",
+    "facts": [
+      "A director could start with a concept, work through a shot plan and decide which scenes to generate.",
+      "Google limited the initial desktop web preview to eligible AI Ultra subscribers."
+    ],
+    "src": [
+      "Google · Google Flow agent",
+      "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
+    ],
+    "stage": "Early access",
+    "mcp": 0,
+    "lane": "eco"
+  }
+]);
+A26.push(...[
+ {
+  "k": "gmail",
+  "m": 1,
+  "d": 8,
+  "who": "Google",
+  "lane": "eco",
+  "title": "Gmail AI Overviews",
+  "topics": [
+   "daily",
+   "business"
+  ],
+  "line": "Who sent that estimate for the bathroom renovation?",
+  "facts": [
+   "Gmail could find the answer from a description, even if you’d forgotten the plumber’s name.",
+   "Google started in the US in English. Thread summaries were free, while questions across the inbox required AI Pro or Ultra."
+  ],
+  "stage": "Rollout",
+  "mcp": 0,
+  "when": null,
+  "src": [
+   "Google · Gmail AI Overviews",
+   "https://blog.google/products-and-platforms/products/gmail/gmail-is-entering-the-gemini-era/"
+  ]
+ },
+ {
+  "k": "alexa",
+  "m": 2,
+  "d": 4,
+  "who": "Amazon",
+  "lane": "eco",
+  "title": "Alexa+ reaches the US nationwide",
+  "topics": [
+   "daily"
+  ],
+  "line": "Parents could forward the school schedule and have Alexa add the dates to the family calendar.",
+  "facts": [
+   "That meant one less round of copying dates from a school email into a shared calendar.",
+   "US Prime members gained access at no extra cost. Alexa+ could also help arrange a ride or book a table."
+  ],
+  "stage": "",
+  "mcp": 0,
+  "when": null,
+  "src": [
+   "Amazon · Alexa+ reaches the US nationwide",
+   "https://www.aboutamazon.com/news/devices/alexa-plus-available-free-prime-members-us"
+  ]
+ },
+ {
+  "k": "android",
+  "m": 2,
+  "d": 25,
+  "who": "Google",
+  "lane": "eco",
+  "title": "Gemini takes on errands on Android",
+  "topics": [
+   "daily"
+  ],
+  "line": "Google showed how Gemini could put together a grocery order on a phone.",
+  "facts": [
+   "You could follow progress through notifications, take over or stop the task.",
+   "The planned beta covered select delivery and rideshare apps on eligible Pixel 10 and Galaxy S26 phones."
+  ],
+  "stage": "Preview",
+  "mcp": 0,
+  "when": null,
+  "src": [
+   "Google · Gemini takes on errands on Android",
+   "https://blog.google/innovation-and-ai/products/gemini-app/android-multi-step-tasks/"
+  ]
+ },
+ {
+  "k": "nb2",
+  "m": 2,
+  "d": 26,
+  "who": "Google",
+  "lane": "eco",
+  "title": "Nano Banana 2",
+  "topics": [
+   "design",
+   "marketing",
+   "social"
+  ],
+  "line": "A marketer could change the language on a poster without starting over.",
+  "facts": [
+   "The model could translate text inside an image and help keep the same products and characters recognizable across a series.",
+   "Google began rolling it out in Gemini, Search and Google Ads."
+  ],
+  "stage": "Rollout",
+  "mcp": 0,
+  "when": null,
+  "src": [
+   "Google · Nano Banana 2",
+   "https://blog.google/innovation-and-ai/technology/ai/nano-banana-2/"
+  ]
+ },
+ {
+  "k": "notebook",
+  "m": 3,
+  "d": 4,
+  "who": "Google",
+  "lane": "eco",
+  "title": "NotebookLM Cinematic Video Overviews",
+  "topics": [
+   "education",
+   "video"
+  ],
+  "line": "Students could turn their own reading material into a narrated video.",
+  "facts": [
+   "NotebookLM used Gemini, Nano Banana Pro and Veo to choose a structure and illustrate the material with animation.",
+   "The first release was in English for Google AI Ultra subscribers aged 18 and over."
+  ],
+  "stage": "",
+  "mcp": 0,
+  "when": null,
+  "src": [
+   "Google · NotebookLM Cinematic Video Overviews",
+   "https://blog.google/innovation-and-ai/products/notebooklm/generate-your-own-cinematic-video-overviews-in-notebooklm/"
+  ]
+ },
+ {
+  "k": "workspace",
+  "m": 3,
+  "d": 10,
+  "who": "Google",
+  "lane": "eco",
+  "title": "Gemini in Docs, Sheets, Slides and Drive",
+  "topics": [
+   "business",
+   "education"
+  ],
+  "line": "A coach could use last season’s notes and emails to draft a plan for the new team.",
+  "facts": [
+   "You chose the source material. In Docs, you could also point Gemini to last year’s template to match its format.",
+   "Google began with AI Pro and Ultra subscribers."
+  ],
+  "stage": "Beta",
+  "mcp": 0,
+  "when": null,
+  "src": [
+   "Google · Gemini in Docs, Sheets, Slides and Drive",
+   "https://blog.google/products-and-platforms/products/workspace/gemini-workspace-updates-march-2026/"
+  ]
+ },
+ {
+  "k": "stitch",
+  "m": 3,
+  "d": 18,
+  "who": "Google",
+  "lane": "eco",
+  "title": "Stitch gets a design canvas",
+  "topics": [
+   "design",
+   "tech"
+  ],
+  "line": "A designer could talk through a change while looking at a prototype.",
+  "facts": [
+   "The canvas took sketches, text and code as starting points for an interface.",
+   "Voice controls let designers ask for feedback and try other layouts while the screens were in view."
+  ],
+  "stage": "",
+  "mcp": 0,
+  "when": null,
+  "src": [
+   "Google · Stitch gets a design canvas",
+   "https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-ai-ui-design/"
+  ]
+ },
+ {
+  "k": "claudedesign",
+  "m": 4,
+  "d": 17,
+  "who": "Anthropic",
+  "lane": "ant",
+  "title": "Claude Design",
+  "topics": [
+   "design",
+   "marketing",
+   "business"
+  ],
+  "line": "Teams could turn a static mockup into a prototype that customers could try.",
+  "facts": [
+   "A reviewer could leave a comment on the exact part of the design that needed work.",
+   "The preview also supported presentations and one-page documents."
+  ],
+  "stage": "Research preview",
+  "mcp": 0,
+  "when": null,
+  "src": [
+   "Anthropic · Claude Design",
+   "https://www.anthropic.com/news/claude-design-anthropic-labs"
+  ]
+ },
+ {
+  "k": "adobeclaude",
+  "m": 4,
+  "d": 28,
+  "who": "Adobe",
+  "lane": "eco",
+  "title": "Photoshop and Illustrator tools in Claude",
+  "topics": [
+   "design",
+   "marketing",
+   "social",
+   "video"
+  ],
+  "line": "A designer could ask Claude to retouch a batch of headshots or edit vector artwork.",
+  "facts": [
+   "Adobe’s connector brought more than 50 tools into the chat, including features from Photoshop and Illustrator.",
+   "For a team page, you could ask for consistent lighting and portrait crops across the photos, then refine individual images in Adobe’s apps."
+  ],
+  "stage": "",
+  "mcp": 0,
+  "when": null,
+  "src": [
+   "Adobe · Photoshop and Illustrator tools in Claude",
+   "https://blog.adobe.com/en/publish/2026/04/28/adobe-for-creativity-connector"
+  ]
+ },
+ {
+  "k": "adobegpt",
+  "m": 8,
+  "d": 6,
+  "who": "Adobe",
+  "lane": "eco",
+  "title": "Adobe’s unified plugin for ChatGPT",
+  "topics": [
+   "design",
+   "marketing",
+   "social",
+   "video"
+  ],
+  "line": "An online seller could prepare a set of product shots and turn them into campaign materials in the same chat.",
+  "facts": [
+   "Adobe brought more than 70 tools together in ChatGPT Work and Codex, including capabilities from Photoshop and Illustrator.",
+   "You could batch edit the photos, then open the main image in Photoshop to refine its layers and masks."
+  ],
+  "stage": "",
+  "mcp": 0,
+  "when": null,
+  "src": [
+   "Adobe · Adobe’s unified plugin for ChatGPT",
+   "https://blog.adobe.com/en/publish/2026/08/06/introducing-adobe-chatgpt-create-edit-get-work-done-all-in-chatgpt"
+  ]
+ },
+ {
+  "k": "instinct",
+  "m": 8,
+  "d": 19,
+  "who": "Instinct",
+  "lane": "eco",
+  "title": "Instinct",
+  "topics": [
+   "agents",
+   "daily"
+  ],
+  "line": "You could text or call a personal assistant to rearrange your evening.",
+  "facts": [
+   "In one example, the assistant reschedules a dentist visit and a dinner reservation after a change of plans.",
+   "The service opened by invitation in August. Instinct handled the setup for you."
+  ],
+  "stage": "Invite only",
+  "mcp": 0,
+  "when": "August",
+  "src": [
+   "Instinct · Instinct",
+   "https://instinct.com/"
+  ]
+ },
+ {
+  "k": "muse",
+  "m": 9,
+  "d": 8,
+  "who": "Meta",
+  "lane": "eco",
+  "title": "Muse",
+  "topics": [
+   "agents",
+   "daily",
+   "social"
+  ],
+  "line": "A recipe saved on Instagram could become the shopping list for dinner.",
+  "facts": [
+   "Meta showed how Muse could use remembered dietary restrictions when suggesting a menu for friends.",
+   "Muse started rolling out in the US. It could keep working after you closed the app and come back for approval before a purchase."
+  ],
+  "stage": "US rollout",
+  "mcp": 0,
+  "when": null,
+  "src": [
+   "Meta · Muse",
+   "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/"
+  ]
+ },
+ {
+  "k": "images",
+  "m": 9,
+  "d": 8,
+  "who": "OpenAI",
+  "lane": "oai",
+  "title": "ChatGPT Images 2.5",
+  "topics": [
+   "design",
+   "social",
+   "marketing"
+  ],
+  "line": "You could point to the part of a picture you wanted changed.",
+  "facts": [
+   "A comment directly on the image could show which object needed attention. A sketch could show where it should go.",
+   "That made it easier to give feedback on a draft without describing the entire scene again."
+  ],
+  "stage": "",
+  "mcp": 0,
+  "when": null,
+  "src": [
+   "OpenAI · ChatGPT Images 2.5",
+   "https://openai.com/index/introducing-chatgpt-images-2-5/"
+  ]
+ },
+ {
+  "k": "siri",
+  "m": 9,
+  "d": 14,
+  "who": "Apple",
+  "lane": "eco",
+  "title": "Siri AI",
+  "topics": [
+   "daily",
+   "business"
+  ],
+  "line": "Siri could look across Mail, Messages and Photos for information you’d forgotten.",
+  "facts": [
+   "Imagine looking for the address a friend sent you last week. You could use that context to find it, then ask Siri to draft a reply.",
+   "After a June 8 preview, Apple began rolling out the English beta on devices that support Apple Intelligence."
+  ],
+  "stage": "Beta rollout",
+  "mcp": 0,
+  "when": null,
+  "src": [
+   "Apple · Siri AI",
+   "https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/"
+  ]
+ },
+ {
+  "k": "duet",
+  "m": 10,
+  "d": 21,
+  "who": "Anthropic",
+  "lane": "ant",
+  "title": "Claude Duet",
+  "topics": [
+   "agents",
+   "business",
+   "daily"
+  ],
+  "line": "Duet could read across connected apps and tell you what mattered before your first meeting.",
+  "facts": [
+   "After the morning briefing, it could flag changes during the day and help schedule follow-ups.",
+   "Anthropic introduced Duet in research preview. On December 10, it opened access without a waitlist on supported Pro, Max, Ultra and Team plans."
+  ],
+  "stage": "Research preview",
+  "mcp": 0,
+  "when": null,
+  "src": [
+   "Anthropic · Claude Duet",
+   "https://claude.com/resources/articles/claude-duet"
+  ]
+ },
+ {
+  "k": "sirilang",
+  "m": 10,
+  "d": 26,
+  "who": "Apple",
+  "lane": "eco",
+  "title": "Siri AI adds five languages",
+  "topics": [
+   "daily"
+  ],
+  "line": "People could use the new Siri in Portuguese, Spanish, French, Japanese and Korean.",
+  "facts": [
+   "That matters when a family chat, appointment details and the reply you want to send are all in the same language.",
+   "Apple added the languages in its 27.2 software updates for eligible devices."
+  ],
+  "stage": "Beta expansion",
+  "mcp": 0,
+  "when": null,
+  "src": [
+   "Apple · Siri AI adds five languages",
+   "https://www.apple.com/newsroom/2026/10/siri-ai-is-available-in-more-languages-starting-today/"
+  ]
+ },
+ {
+  "k": "mcpadobe",
+  "m": 11,
+  "d": 10,
+  "who": "Adobe",
+  "lane": "eco",
+  "title": "Local agents in Creative Cloud",
+  "topics": [
+   "design",
+   "video",
+   "tech"
+  ],
+  "line": "Adobe showed how an outside agent could work directly in a project file on your computer.",
+  "facts": [
+   "In the preview, Photoshop layers, Illustrator vectors and Premiere sequences stayed editable. You could take over by hand.",
+   "Adobe planned a private beta for early 2027 for this wider integration across four desktop apps."
+  ],
+  "stage": "Preview",
+  "mcp": 1,
+  "when": null,
+  "src": [
+   "Adobe · Local agents in Creative Cloud",
+   "https://news.adobe.com/news/2026/11/adobe-transforms-creative-cloud-tools"
+  ]
+ },
+ {
+  "k": "nb3",
+  "m": 12,
+  "d": 8,
+  "who": "Google",
+  "lane": "eco",
+  "title": "Nano Banana 3",
+  "topics": [
+   "design",
+   "marketing",
+   "social"
+  ],
+  "line": "A designer could change a headline, move a product or match a brand color in an existing image.",
+  "facts": [
+   "The model could separate objects into layers, making it easier to revise one part of the composition at a time.",
+   "Google began rolling it out across products including Gemini and Flow. Editing options varied by product."
+  ],
+  "stage": "Rollout",
+  "mcp": 0,
+  "when": null,
+  "src": [
+   "Google · Nano Banana 3",
+   "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+  ]
+ },
+ {
+  "k": "emaildot",
+  "m": 12,
+  "d": 8,
+  "who": "OpenAI",
+  "lane": "oai",
+  "title": "Email your dot",
+  "topics": [
+   "daily",
+   "business"
+  ],
+  "line": "You could forward one email thread to your dot without connecting your entire inbox.",
+  "facts": [
+   "Give your dot its own email address, forward the conversation and tell it what you need.",
+   "For example, you could send a long thread about a trip and ask for a list of the decisions everyone still needs to make."
+  ],
+  "stage": "",
+  "mcp": 0,
+  "when": null,
+  "src": [
+   "OpenAI · Email your dot",
+   "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+  ]
+ },
+ {
+  "k": "adobemuse",
+  "m": 12,
+  "d": 10,
+  "who": "Adobe",
+  "lane": "eco",
+  "title": "Adobe tools in Muse and Claude",
+  "topics": [
+   "design",
+   "marketing",
+   "social"
+  ],
+  "line": "Muse could use Adobe tools, and Claude users could fine-tune an image beside the conversation.",
+  "facts": [
+   "A small business owner could ask Muse for help preparing campaign materials.",
+   "In Claude’s interactive editor, you could adjust contrast, lighting and saturation yourself after asking for an initial edit."
+  ],
+  "stage": "",
+  "mcp": 0,
+  "when": null,
+  "src": [
+   "Adobe · Adobe tools in Muse and Claude",
+   "https://blog.adobe.com/en/publish/2026/12/10/adobe-expands-ai-assistant-connectors"
+  ]
+ },
+ {
+  "k": "geminiagent",
+  "m": 12,
+  "d": 14,
+  "who": "Google",
+  "lane": "eco",
+  "title": "Gemini agent",
+  "topics": [
+   "agents",
+   "daily",
+   "business"
+  ],
+  "line": "You could ask Gemini to pull deadlines out of household emails and add them to your calendar.",
+  "facts": [
+   "Gemini could keep working after a voice conversation ended and let you know when a draft or comparison was ready.",
+   "The initial rollout covered eligible users in the US, Canada, Australia and South Korea."
+  ],
+  "stage": "Rollout",
+  "mcp": 0,
+  "when": null,
+  "src": [
+   "Google · Gemini agent",
+   "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+  ]
+ },
+ {
+  "k": "openclaw",
+  "m": 1,
+  "d": 29,
+  "who": "Open source",
+  "lane": "eco",
+  "title": "OpenClaw",
+  "topics": [
+   "agents",
+   "daily",
+   "tech"
+  ],
+  "line": "A message from your phone could start a task on your own computer.",
+  "facts": [
+   "Peter Steinberger started the project in November 2025. The January release introduced the OpenClaw name.",
+   "You could reach it from WhatsApp, Telegram or Slack. You chose where it ran and which tools it could use."
+  ],
+  "stage": "",
+  "mcp": 0,
+  "when": null,
+  "src": [
+   "Open source · OpenClaw",
+   "https://openclaw.ai/blog/introducing-openclaw"
+  ]
+ },
+ {
+  "k": "dots",
+  "m": 9,
+  "d": 29,
+  "who": "OpenAI",
+  "lane": "oai",
+  "title": "ChatGPT dots",
+  "topics": [
+   "agents",
+   "business",
+   "daily",
+   "social"
+  ],
+  "line": "One early user’s dot noticed a missing invoice, drafted it and waited for approval before sending it.",
+  "facts": [
+   "A dot could keep working in the cloud between conversations and use the apps you connected.",
+   "For a podcaster, that might mean preparing show notes and draft posts each time a new interview transcript arrives."
+  ],
+  "stage": "Initial rollout",
+  "mcp": 0,
+  "when": null,
+  "src": [
+   "OpenAI · ChatGPT dots",
+   "https://openai.com/index/introducing-dots/"
+  ]
+ }
+]);
+const topicNames={agents:"Personal agents",daily:"Everyday life","design": "Design", "social": "Social media", "marketing": "Marketing", "video": "Video", "business": "Business", "education": "Education", "tech": "Engineering & IT", "mcp": "MCP"};
+const workAreas={
+ 'cowork-preview':['business'], 'rovo':['tech','business'], 'frontier':['business','tech'],
+ 'cowork-plugins':['business'], 'cowork-ga':['business'], 
+ 'one-claude':['business'], 'apps-beside':['business','design'], 'one-chatgpt':['business']
+};
+const tint={agents:"#c34530",daily:"#138284",design:'#a359c0',social:'#ce5274',marketing:'#bf740f',video:'#4767c2',business:'#128677',education:'#498936'};
+A26.sort((a,b)=>a.m-b.m||a.d-b.d);
+A26.forEach((a, i) => { a.i=i; a.topics=a.topics||workAreas[a.k]||['tech'];
+ a.color=tint[a.topics[0]]||LANE[a.lane][1]; a.date = a.when || (MON[a.m - 1] + ' ' + a.d); });
+const detailLabel=a=>[topicNames[a.topics.includes(filt)?filt:a.topics[0]],a.stage].filter(Boolean).join(' · ');
+const card = a => '<article class="cd" data-k="'+a.k+'" style="--lane:'+a.color+'">' +
+  '<button class="hd" type="button" aria-expanded="false" aria-controls="m-'+a.k+'">' +
+  '<span class="dl"><i></i>'+esc(a.date+' · '+a.who)+(a.mcp?'<span class="mcp">MCP</span>':'')+'</span>'+
+  '<span class="tt">'+esc(a.title)+'</span><span class="ln">'+esc(a.line)+'</span><span class="field">'+esc(detailLabel(a))+'</span></button>'+
+  '<div inert class="more" id="m-'+a.k+'"><div><ul>'+a.facts.map(f=>'<li>'+esc(f)+'</li>').join('')+'</ul>'+
+  '<a href="'+esc(a.src[1])+'" target="_blank" rel="noopener">'+esc(a.src[0])+' ↗</a></div></div></article>';
+const b26=$('#play26'), st26=$('#stat26'), track=$('#track26'), focusBox=$('#focus26');
+let list=A26, filt='all';
+const show26=(k,i,n)=>{
+ const a=list[i];
+ $$('#agentRoute button').forEach(btn=>btn.setAttribute('aria-pressed',String(filt==='agents'&&btn.dataset.key===k)));
+ st26.textContent=(i+1)+' of '+n+(n===1?' milestone':' milestones');
+ $$('#track26 button').forEach((el,j)=>{
+   el.setAttribute('aria-pressed',String(i===j));el.classList.toggle('past',j<i);
+ });
+ if(focusBox.dataset.key===k&&focusBox.dataset.filter===filt)return;focusBox.dataset.filter=filt;
+ focusBox.dataset.key=k;
+ focusBox.style.setProperty('--lane',a.color);
+ focusBox.innerHTML='<div><div class="stamp">'+esc(a.date)+' &nbsp; / &nbsp; '+esc(a.who)+'</div><div class="field">'+esc(detailLabel(a))+'</div><h3>'+esc(a.title)+'</h3><p>'+esc(a.line)+'</p></div><div><ul>'+a.facts.map(t=>'<li>'+esc(t)+'</li>').join('')+'</ul><a target="_blank" rel="noopener" href="'+esc(a.src[1])+'">'+esc(a.src[0])+' ↗</a></div>';
+ if(!motion.matches)Array.from(focusBox.children).forEach((el,j)=>el.animate([{opacity:.2,transform:'translateY(10px)'},{opacity:1,transform:'none'}],{duration:400,delay:j*70,fill:'backwards',easing:'ease-out'}));
+};
+const player26=player(b26,$('.y26'),'Play timeline',()=>list.map(a=>a.k),show26,k=>show26(k,list.findIndex(a=>a.k===k),list.length));
+const route=$('#agentRoute'), more26=$('#more26');
+const routeNames={openclaw:'OpenClaw',instinct:'Instinct',muse:'Muse',dots:'ChatGPT dots',duet:'Claude Duet',geminiagent:'Gemini agent'};
+route.innerHTML=A26.filter(a=>a.topics.includes('agents')).map(a=>'<button type="button" data-key="'+a.k+'"><span>'+esc(a.date)+'</span><strong>'+routeNames[a.k]+'</strong></button>').join('');
+function showCards(expanded){
+ const showMore=list.length>9;
+ more26.hidden=!showMore;
+ more26.setAttribute('aria-expanded',String(expanded));
+ more26.textContent=expanded?'Show fewer':'Show all '+list.length+' milestones';
+ $$('#tl26 .cd').forEach((el,i)=>el.hidden=showMore&&!expanded&&i>=9);
+}
+more26.onclick=()=>{
+ const expanded=more26.getAttribute('aria-expanded')!=='true';
+ showCards(expanded);
+ if(!expanded)$('.browse').scrollIntoView({block:'start'});
+};
+route.onclick=e=>{
+ const el=e.target.closest('button');if(!el)return;
+ filter26('agents');
+ player26.select(el.dataset.key);
+ b26.focus({preventScroll:true});
+ $('.y26').scrollIntoView({behavior:motion.matches?'instant':'smooth',block:'start'});
+};
+const company=$('#company26');
+const companies=[...new Set(A26.map(a=>a.who).concat(['Khan Academy','OpenClaw']))].filter(x=>!x.includes(' & ')).sort();
+companies.forEach(name=>company.add(new Option(name,name)));
+company.add(new Option('Ecosystem and standards','eco'));
+company.onchange=()=>filter26(company.value,true);
+function filter26(f,byCompany=false){
+ filt=f;
+ if(!byCompany)company.value='all';
+ list=A26.filter(a=>f==='all'||(byCompany?
+   (f==='eco'?a.lane==='eco':a.who.split(' & ').includes(f)||(f==='Google'&&a.who==='YouTube'||f==='OpenClaw'&&a.k==='openclaw'||f==='OpenAI'&&a.k==='adobegpt'||f==='Anthropic'&&['adobeclaude','adobemuse'].includes(a.k)||f==='Meta'&&a.k==='adobemuse')):
+   (f==='mcp'?a.mcp:a.topics.includes(f))));
+ $$('.fields .chip').forEach(c=>c.setAttribute('aria-pressed',String((!byCompany||f==='all')&&c.dataset.f===f)));
+ track.classList.toggle('long',list.length>16);
+ $('.browse').textContent=f==='all'?'Explore the milestones':(byCompany?company.selectedOptions[0].text:topicNames[f])+' · '+list.length+(list.length===1?' milestone':' milestones');
+ track.innerHTML=list.map(a=>'<button type="button" data-k="'+a.k+'" style="--lane:'+a.color+'" aria-label="'+esc(a.date+' · '+a.title)+'" title="'+esc(a.date+' · '+a.title)+'"></button>').join('');
+ $('#tl26').innerHTML=list.map(card).join('');showCards(false);
+ player26.select(list[0].k);
+ b26.disabled=list.length<2; $('#a260').disabled=$('#a261').disabled=b26.disabled;
+}
+$$('.chip[data-f]').forEach(c=>c.onclick=()=>filter26(c.dataset.f));
+track.onclick=e=>{const btn=e.target.closest('button');if(btn)player26.select(btn.dataset.k)};
+focusBox.addEventListener('focusin',player26.pause);
+$('#tl26').addEventListener('click',e=>{
+ const h=e.target.closest('.hd');if(!h)return;
+ player26.pause();
+ const el=h.closest('.cd'),open=el.classList.toggle('open');
+ h.setAttribute('aria-expanded',String(open));el.querySelector('.more').inert=!open;
+});
+filter26('agents');
+
+/* readiness check */
+const qs = $$('#qs input');
+const upd = () => {
+  const n = qs.filter(q => q.checked).length;
+  $('#qn').textContent = n === 5 ? '5 of 5 answered · Ready to test' : n + ' of 5 answered';
+  $('#qbar').style.width = (n / 5 * 100) + '%';
+};
+qs.forEach(q => q.addEventListener('change', upd));
+upd();
+}
+</script>
+</body>
+</html>

@@ -3,6 +3,19 @@ import { Link } from 'react-router-dom';
 import { ArrowUpRight } from 'lucide-react';
 import { posts, formatDate } from '../data/posts';
 
+// Standalone posts (with `href`) need a full page load so the static HTML is
+// served; regular posts use client-side routing.
+const PostLink = ({ post, className, children }) =>
+    post.href ? (
+        <a href={post.href} className={className}>
+            {children}
+        </a>
+    ) : (
+        <Link to={`/blog/${post.slug}`} className={className}>
+            {children}
+        </Link>
+    );
+
 const Writing = () => {
     return (
         <section id="writing" className="py-24 md:py-32 border-t border-neutral-200">
@@ -30,7 +43,7 @@ const Writing = () => {
                             transition={{ duration: 0.6, delay: index * 0.05 }}
                             className="group border-b border-neutral-200/80 first:border-t py-8 md:py-10"
                         >
-                            <Link to={`/blog/${post.slug}`} className="grid grid-cols-1 md:grid-cols-12 gap-4 md:gap-8">
+                            <PostLink post={post} className="grid grid-cols-1 md:grid-cols-12 gap-4 md:gap-8">
                                 <div className="md:col-span-3">
                                     <p className="font-mono text-[10px] text-neutral-500 uppercase tracking-widest">
                                         {formatDate(post.date)}
@@ -52,7 +65,7 @@ const Writing = () => {
                                         <ArrowUpRight size={12} className="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
                                     </span>
                                 </div>
-                            </Link>
+                            </PostLink>
                         </motion.article>
                     ))}
                 </div>

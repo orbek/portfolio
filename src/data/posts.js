@@ -2,9 +2,11 @@
 // To add a post: create a file in src/posts/, then import it and add it below.
 import beautyOfLearning from '../posts/beauty-of-learning-begins-with-why.jsx';
 import ticketRouting from '../posts/ticket-routing-frontier-models.jsx';
+import portalsToAgents from '../posts/from-portals-to-agents.js';
 
 // Newest first.
-export const posts = [beautyOfLearning, ticketRouting].sort(
+// A post with `href` is a standalone page in public/ and is linked directly.
+export const posts = [beautyOfLearning, ticketRouting, portalsToAgents].sort(
     (a, b) => new Date(b.date) - new Date(a.date),
 );
 
