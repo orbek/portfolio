@@ -9,6 +9,11 @@ const BlogPost = () => {
     const post = getPostBySlug(slug);
 
     useEffect(() => {
+        // Standalone posts are static pages; load them directly.
+        if (post?.href) {
+            window.location.replace(post.href);
+            return undefined;
+        }
         if (!post) return undefined;
 
         const previousTitle = document.title;
@@ -25,6 +30,10 @@ const BlogPost = () => {
 
     if (!post) {
         return <Navigate to="/" replace />;
+    }
+
+    if (post.href) {
+        return null;
     }
 
     const { title, date, readTime, cover, coverAlt, Content } = post;

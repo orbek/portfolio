@@ -9,7 +9,8 @@ import { posts } from './data/posts';
 
 export const routes = [
     { path: '/' },
-    ...posts.map((post) => ({
+    // Posts with `href` are standalone pages in public/; don't overwrite them.
+    ...posts.filter((post) => !post.href).map((post) => ({
         path: `/blog/${post.slug}`,
         title: `${post.title} | Carlos Barbosa`,
         description: post.excerpt,
