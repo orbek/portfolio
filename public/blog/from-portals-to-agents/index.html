@@ -22,7 +22,7 @@
     <meta name="description" content="Carlos Barbosa looks back at how AI agents changed his work in 2026 and what it would take to trust them with more in 2027.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 
 :root{color-scheme:light dark}
@@ -243,7 +243,7 @@ body{margin:0;background:light-dark(#ffffff,#16191c);overflow-x:clip}
 #tl26 .cd{animation:rise .38s ease-out backwards}
 #tl26 .hd{position:relative}
 #tl26 .hd:after{content:"+";position:absolute;top:10px;right:13px;font-weight:500;color:var(--lane)}
-#tl26 .open .hd:after{content:"?"}
+#tl26 .open .hd:after{content:"−"}
 #tl26 .dl{padding-right:17px;flex-wrap:wrap;gap:5px}
 #tl26 .cd:hover{border-color:var(--lane)}
 @media(max-width:1060px){#tl26{grid-template-columns:repeat(2,minmax(0,1fr))}.dbx .stat{margin-left:0}.dbx .y26 .stat{order:1;margin-right:30%}.y26 .chip{order:2}.dbx .ctl{row-gap:10px}}
@@ -322,6 +322,48 @@ body{margin:0;background:light-dark(#ffffff,#16191c);overflow-x:clip}
 @media(max-width:1199px) and (min-width:821px),(max-width:580px){.dbx .nav{display:flex;flex-wrap:wrap;max-width:none}.dbx .nav a{padding-inline:10px}}
 @media(max-width:950px){#agentRoute{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:570px){#agentRoute{grid-template-columns:repeat(2,1fr)}.dbx #agentRoute button{padding:12px;font-size:15px}.dbx .fields{gap:4px}.dbx .fields .chip{padding-inline:8px}}
+
+/* databarbosa.com theme: white ground, true greys, one cobalt accent, and the site's fonts
+   (Space Grotesk for headings and controls, Source Serif 4 for reading, JetBrains Mono for labels). */
+:root,:root[data-theme=dark]{color-scheme:light}
+body{background:#ffffff}
+::selection{background:rgba(29,63,216,.16);color:#111111}
+.dbx{--bg:#ffffff;--ink:#111111;--mute:#575757;--panel:#ffffff;--card:#f4f4f5;--line:#e5e5e5;--red:#1d3fd8;--ant:#c0504d;--oai:#444444;--eco:#1d3fd8;
+ font:18px/1.7 "Source Serif 4",Georgia,serif;color:#303030}
+.dbx h1,.dbx h2,.dbx h3,.dbx .pull,.dbx .ask,.dbx .prompt,.cd .tt,
+.dbx button,.dbx .btn,.dbx .chip,.dbx .nav a,.dbx .stat,.dbx .meter,.dbx .field,.dbx #company26,.dt .meta,.cd .dl,.mx .h,.mx .cap,.ax .nm,.tk span,.dot b,#focus26 .stamp,.qs .n{font-family:"Space Grotesk",system-ui,sans-serif}
+.dbx h1,.dbx h2,.dbx h3{color:#111111;letter-spacing:-.02em}
+.dbx .hero h1{font-size:clamp(46px,5.6vw,76px);line-height:1.02;letter-spacing:-.03em}
+.dbx h2{font-size:clamp(26px,3vw,34px);line-height:1.15}
+.hero{border-bottom:1px solid #e5e5e5}
+.kicker,.demoTop,#phase,.back,#agentRoute button span,.dbx .hero .by{font-family:"JetBrains Mono",ui-monospace,monospace}
+.kicker{font-size:11px;font-weight:500;letter-spacing:.18em;color:#575757}
+.kicker:before{height:2px;background:#1d3fd8}
+.back{font-size:12px;font-weight:400;color:#6b6b6b}
+.back:hover{color:#1d3fd8}
+.dbx .hero .by{font-size:12px;font-weight:400;letter-spacing:.06em;text-transform:uppercase;color:#575757}
+.dbx .lede{font-style:italic;color:#444444}
+.dbx .col p a,.dbx .hero a:not(.back),#sources a,#focus26 a,.dt .src a,.cd .more a{color:#1d3fd8;text-decoration-color:rgba(29,63,216,.4);text-underline-offset:2px}
+.dbx .col p a:hover,#sources a:hover{text-decoration-color:#1d3fd8}
+.dbx .nav a{border-color:#cfcfcf}
+.dbx .nav a:hover{border-color:#1d3fd8;color:#1d3fd8}
+.btn{background:#111111;border-color:#111111}
+.btn:hover{background:#1d3fd8;border-color:#1d3fd8}
+.dbx .mcp{background:#1d3fd8}
+.pull{border-left:2px solid rgba(29,63,216,.4);font-weight:600;color:#111111}
+.stack3 .base{background:#111111}
+.dbx .demo{background:#111111;box-shadow:0 18px 36px -18px rgba(17,17,17,.35)}
+.demoTop{color:#cfcfcf}
+.demoTop button{background:#1f1f1f;border-color:#444444}
+.demoTop button:hover{background:#303030}
+.app rect{fill:#1f1f1f;stroke:#444444}
+.app.current rect{stroke:#6f8bff;fill:#1a2040}
+.demo figcaption{background:#1f1f1f}
+#phase{color:#8ea4ff}
+.demoLine i{background:#4d6bea}
+.site-foot{padding:48px 16px;text-align:center;border-top:1px solid #e5e5e5;background:#ffffff}
+.site-foot a{font:400 12px/1.4 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.03em;color:#6b6b6b;text-decoration:none}
+.site-foot a:hover{color:#1d3fd8}
 </style>
 </head>
 <body>
@@ -350,23 +392,23 @@ body{margin:0;background:light-dark(#ffffff,#16191c);overflow-x:clip}
       <div class="prompt">Are we on track for Friday?</div>
       <svg id="heroArt" viewBox="0 0 480 236" role="img" aria-label="An agent checks Jira, GitHub and Slack via MCP. One issue is open, a test failed and the team is working on a fix.">
         <defs>
-          <pattern id="paper" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1" fill="#41494f"/></pattern>
+          <pattern id="paper" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1" fill="#303030"/></pattern>
           <path id="wire0" d="M110 118 H184 C234 118 205 41 267 41"/>
           <path id="wire1" d="M110 118 H267"/>
           <path id="wire2" d="M110 118 H184 C234 118 205 195 267 195"/>
         </defs>
         <rect width="480" height="236" fill="url(#paper)"/>
-        <g stroke="#59636e" stroke-width="1.7" fill="none"><use href="#wire0"/><use href="#wire1"/><use href="#wire2"/></g>
-        <g stroke="#ff705c" stroke-width="2.5" fill="none"><use class="trace" href="#wire0"/><use class="trace" href="#wire1"/><use class="trace" href="#wire2"/></g>
-        <g id="packet"><circle r="12" fill="#ff826b" opacity=".2"/><circle r="5.5" fill="#fff3e9" stroke="#ff725e" stroke-width="3"/></g>
-        <circle cx="60" cy="118" r="50" fill="#1c252e" stroke="#58616b"/>
-        <circle id="halo" cx="60" cy="118" r="50" fill="none" stroke="#ff735e" stroke-width="2"/>
-        <g id="star" transform="translate(60 103)" stroke="#ff735e" stroke-width="4.5" stroke-linecap="round">
+        <g stroke="#575757" stroke-width="1.7" fill="none"><use href="#wire0"/><use href="#wire1"/><use href="#wire2"/></g>
+        <g stroke="#6f8bff" stroke-width="2.5" fill="none"><use class="trace" href="#wire0"/><use class="trace" href="#wire1"/><use class="trace" href="#wire2"/></g>
+        <g id="packet"><circle r="12" fill="#6f8bff" opacity=".2"/><circle r="5.5" fill="#eef1ff" stroke="#4d6bea" stroke-width="3"/></g>
+        <circle cx="60" cy="118" r="50" fill="#1f1f1f" stroke="#575757"/>
+        <circle id="halo" cx="60" cy="118" r="50" fill="none" stroke="#6f8bff" stroke-width="2"/>
+        <g id="star" transform="translate(60 103)" stroke="#6f8bff" stroke-width="4.5" stroke-linecap="round">
           <path d="M-16 0h32M0-16v32M-11-11l22 22M-11 11l22-22"/>
         </g>
         <text x="60" y="148" font-size="19" text-anchor="middle" font-weight="600" fill="white">Agent</text>
-        <rect x="128" y="103" width="58" height="30" rx="15" fill="#ff755f"/>
-        <text x="157" y="124" font-size="16" font-weight="700" text-anchor="middle" fill="#14191e">MCP</text>
+        <rect x="128" y="103" width="58" height="30" rx="15" fill="#4d6bea"/>
+        <text x="157" y="124" font-size="16" font-weight="700" text-anchor="middle" fill="#ffffff">MCP</text>
         <g class="app" transform="translate(267 10)">
           <rect width="208" height="62" rx="12"/>
           <path d="M16 23l8-8 8 8-8 8zM21 23l3 3 5-6" fill="none" stroke="#83adff" stroke-width="2"/>
@@ -622,6 +664,7 @@ body{margin:0;background:light-dark(#ffffff,#16191c);overflow-x:clip}
 </section>
 
 </div>
+<footer class="site-foot"><a href="/#writing">&larr; More writing</a></footer>
 <script>
 {
 const $ = s => document.querySelector(s);
