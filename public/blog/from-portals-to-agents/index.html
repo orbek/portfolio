@@ -366,6 +366,11 @@ body{background:#ffffff}
 .site-foot{padding:48px 16px;text-align:center;border-top:1px solid #e5e5e5;background:#ffffff}
 .site-foot a{font:400 12px/1.4 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.03em;color:#6b6b6b;text-decoration:none}
 .site-foot a:hover{color:#1d3fd8}
+/* Tighter space between sections, close to the other posts (about 64px between a paragraph and the next heading) */
+.dbx section.band{padding-block:24px}
+.dbx header.hero+section.band,.dbx #closing+section.band{padding-top:56px}
+.dbx section.band:last-of-type{padding-bottom:56px}
+.dbx #closing{padding-block:clamp(36px,5vw,64px)}
 </style>
 </head>
 <body>
