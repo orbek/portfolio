@@ -1,13 +1,92 @@
 import { motion } from 'framer-motion';
 import { Github, ArrowUpRight, Lock } from 'lucide-react';
 
+const ProjectArticle = ({ project }) => (
+    <motion.article
+        initial={{ opacity: 0, y: 30 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true, margin: '-100px' }}
+        transition={{ duration: 0.7 }}
+        className="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12"
+    >
+        {/* Number + Meta */}
+        <div className="md:col-span-3">
+            <span className="font-mono text-6xl md:text-7xl font-bold text-neutral-300 leading-none">
+                {project.number}
+            </span>
+            <div className="mt-4 space-y-3">
+                <p className="font-mono text-[10px] text-neutral-500 uppercase tracking-widest">
+                    {project.subtitle}
+                </p>
+                <div className="flex flex-wrap gap-2">
+                    {project.tags.map((tag, i) => (
+                        <span
+                            key={i}
+                            className="font-mono text-[10px] text-neutral-500 px-2 py-1 border border-neutral-300 rounded"
+                        >
+                            {tag}
+                        </span>
+                    ))}
+                </div>
+            </div>
+        </div>
+
+        {/* Content */}
+        <div className="md:col-span-9">
+            <h3 className="font-display text-2xl md:text-3xl font-bold text-neutral-900 tracking-tight mb-4">
+                {project.title}
+            </h3>
+            <p className={`text-neutral-500 leading-relaxed max-w-2xl ${project.result ? 'mb-4' : 'mb-8'}`}>
+                {project.description}
+            </p>
+            {project.result && (
+                <p className="text-neutral-700 leading-relaxed mb-8 max-w-2xl border-l-2 border-accent/40 pl-4">
+                    {project.result}
+                </p>
+            )}
+
+            <div className="flex items-center gap-6">
+                {project.proprietary && (
+                    <span className="flex items-center gap-2 font-mono text-xs text-neutral-400">
+                        <Lock size={12} />
+                        Proprietary — no public link
+                    </span>
+                )}
+                {project.github && (
+                    <a
+                        href={project.github}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="group flex items-center gap-2 font-mono text-xs text-neutral-400 hover:text-accent transition-colors"
+                    >
+                        <Github size={14} />
+                        Source
+                        <ArrowUpRight size={12} className="opacity-0 group-hover:opacity-100 transition-opacity" />
+                    </a>
+                )}
+                {project.demo && (
+                    <a
+                        href={project.demo}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="group flex items-center gap-2 font-mono text-xs text-accent hover:text-accent-dark transition-colors"
+                    >
+                        Live
+                        <ArrowUpRight size={12} className="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
+                    </a>
+                )}
+            </div>
+        </div>
+    </motion.article>
+);
+
 const Projects = () => {
     const featured = [
         {
             title: 'Enterprise AI Decision Layer',
             subtitle: 'Enterprise Agent Platform · Program Lead',
-            description: 'I led the design of an AI decision layer for a service operations platform. It pulls together the information a reviewer needs, routes uncertain cases to a person, and limits automated actions to what the platform permits.',
-            result: 'We tested it in observe-only mode before allowing it to act. A build-versus-buy review moved the design in-house.',
+            description: 'I led the design of an AI decision layer for a service operations platform, including the build-versus-buy review that moved the design in-house. It pulls together the information a reviewer needs, routes uncertain cases to a person, and limits automated actions to what the platform permits.',
+            result: 'It had to earn its autonomy: we tested it in observe-only mode before allowing it to act.',
             tags: ['Python', 'FastAPI', 'AWS Bedrock', 'Angular', 'SQL Server', 'LLM Evals'],
             proprietary: true,
             number: '01',
@@ -24,7 +103,7 @@ const Projects = () => {
         {
             title: 'GrantLens',
             subtitle: 'AI Grant Discovery Platform · Kojo Analytics',
-            description: 'I built GrantLens to help nonprofits find funding without checking one grant portal at a time.',
+            description: 'I own the product and the engineering behind GrantLens, which I built to help nonprofits find funding without checking one grant portal at a time.',
             result: 'It brings opportunities into one search and helps teams see which grants fit their mission and which eligibility requirements they need to check.',
             tags: ['Next.js', 'React', 'TypeScript', 'Python', 'Azure', 'pgvector', 'OpenAI', 'Stripe', 'MCP'],
             demo: 'https://grantlens.io',
@@ -33,11 +112,16 @@ const Projects = () => {
         {
             title: 'TACOLCY CRM',
             subtitle: 'Nonprofit CRM · Kojo Analytics',
-            description: 'I built a CRM for the Belafonte TACOLCY Center so staff could collect client intake and program data in one place and use it for grant reporting.',
+            description: 'The Belafonte TACOLCY Center kept client, service and donor records in separate spreadsheets and compiled grant reports by hand. I designed and built a CRM around how its staff work, from client intake to service delivery, with kiosks for the front desk and food pantry.',
+            // TODO(Carlos): add a usage or time-saved figure here if TACOLCY agrees to share one.
+            result: 'Staff record an intake, service or pantry visit once, and that data feeds the grant reports.',
             tags: ['React', 'Azure Functions', 'Python', 'SQL Server', 'Docker'],
             demo: 'https://tacolcy.azurewebsites.net/',
             number: '04',
         },
+    ];
+
+    const technical = [
         {
             title: 'Argus — Autonomous Trading Agent',
             subtitle: 'Personal Project · Multi-Agent AI System · Decision Layer Open-Sourced',
@@ -112,84 +196,30 @@ const Projects = () => {
 
                 {/* Featured projects */}
                 <div className="space-y-20 md:space-y-32 mb-24 md:mb-32">
-                    {featured.map((project, index) => (
-                        <motion.article
-                            key={index}
-                            initial={{ opacity: 0, y: 30 }}
-                            whileInView={{ opacity: 1, y: 0 }}
-                            viewport={{ once: true, margin: '-100px' }}
-                            transition={{ duration: 0.7 }}
-                            className="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12"
-                        >
-                            {/* Number + Meta */}
-                            <div className="md:col-span-3">
-                                <span className="font-mono text-6xl md:text-7xl font-bold text-neutral-300 leading-none">
-                                    {project.number}
-                                </span>
-                                <div className="mt-4 space-y-3">
-                                    <p className="font-mono text-[10px] text-neutral-500 uppercase tracking-widest">
-                                        {project.subtitle}
-                                    </p>
-                                    <div className="flex flex-wrap gap-2">
-                                        {project.tags.map((tag, i) => (
-                                            <span
-                                                key={i}
-                                                className="font-mono text-[10px] text-neutral-500 px-2 py-1 border border-neutral-300 rounded"
-                                            >
-                                                {tag}
-                                            </span>
-                                        ))}
-                                    </div>
-                                </div>
-                            </div>
+                    {featured.map((project) => (
+                        <ProjectArticle key={project.number} project={project} />
+                    ))}
+                </div>
 
-                            {/* Content */}
-                            <div className="md:col-span-9">
-                                <h3 className="font-display text-2xl md:text-3xl font-bold text-neutral-900 tracking-tight mb-4">
-                                    {project.title}
-                                </h3>
-                                <p className={`text-neutral-500 leading-relaxed max-w-2xl ${project.result ? 'mb-4' : 'mb-8'}`}>
-                                    {project.description}
-                                </p>
-                                {project.result && (
-                                    <p className="text-neutral-700 leading-relaxed mb-8 max-w-2xl border-l-2 border-accent/40 pl-4">
-                                        {project.result}
-                                    </p>
-                                )}
+                {/* Technical depth */}
+                <motion.div
+                    initial={{ opacity: 0 }}
+                    whileInView={{ opacity: 1 }}
+                    viewport={{ once: true }}
+                    transition={{ duration: 0.6 }}
+                    className="mb-16 md:mb-24 pt-16 md:pt-24 border-t border-neutral-200"
+                >
+                    <h2 className="font-display text-3xl md:text-4xl font-bold text-neutral-900 tracking-tight">
+                        Technical Depth
+                    </h2>
+                    <p className="text-neutral-500 leading-relaxed mt-4 max-w-2xl">
+                        Agent systems and reference architectures that show how I build.
+                    </p>
+                </motion.div>
 
-                                <div className="flex items-center gap-6">
-                                    {project.proprietary && (
-                                        <span className="flex items-center gap-2 font-mono text-xs text-neutral-400">
-                                            <Lock size={12} />
-                                            Proprietary — no public link
-                                        </span>
-                                    )}
-                                    {project.github && (
-                                        <a
-                                            href={project.github}
-                                            target="_blank"
-                                            rel="noopener noreferrer"
-                                            className="group flex items-center gap-2 font-mono text-xs text-neutral-400 hover:text-accent transition-colors"
-                                        >
-                                            <Github size={14} />
-                                            Source
-                                            <ArrowUpRight size={12} className="opacity-0 group-hover:opacity-100 transition-opacity" />
-                                        </a>
-                                    )}
-                                    {project.demo && (
-                                        <a
-                                            href={project.demo}
-                                            target="_blank"
-                                            rel="noopener noreferrer"
-                                            className="group flex items-center gap-2 font-mono text-xs text-accent hover:text-accent-dark transition-colors"
-                                        >
-                                            Live
-                                            <ArrowUpRight size={12} className="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
-                                        </a>
-                                    )}
-                                </div>
-                            </div>
-                        </motion.article>
+                <div className="space-y-20 md:space-y-32 mb-24 md:mb-32">
+                    {technical.map((project) => (
+                        <ProjectArticle key={project.number} project={project} />
                     ))}
                 </div>
 

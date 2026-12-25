@@ -51,10 +51,10 @@ const Hero = () => {
                             animate={{ opacity: 1, y: 0 }}
                             transition={{ duration: 0.6, delay: 0.8 }}
                         >
-                            I build AI systems and put them into production.{' '}
+                            I lead AI from strategy to production, and I still build.{' '}
                             <span className="text-neutral-800">
-                                At Harvard Maintenance, I lead the AI team and stay hands-on
-                                from the first conversation through design, testing and rollout.
+                                At Harvard Maintenance, I set the AI roadmap, lead the team, and
+                                work directly with the people who will use what we ship.
                             </span>
                         </motion.p>
                     </div>

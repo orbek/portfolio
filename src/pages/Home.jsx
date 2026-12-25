@@ -1,6 +1,7 @@
 import Navbar from '../components/Navbar';
 import Hero from '../components/Hero';
 import About from '../components/About';
+import Approach from '../components/Approach';
 import Projects from '../components/Projects';
 import Writing from '../components/Writing';
 import Certifications from '../components/Certifications';
@@ -16,6 +17,7 @@ function Home() {
             <main>
                 <Hero />
                 <About />
+                <Approach />
                 <Projects />
                 <Writing />
                 <Certifications />
