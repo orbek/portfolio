@@ -307,8 +307,6 @@ function Content() {
                 </li>
             </ol>
 
-            <h2>Closing</h2>
-
             <p>
                 A year ago the question was whether you could build an agent. Now the
                 question is what you will hand to one, and what you will keep for
