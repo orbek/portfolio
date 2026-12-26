@@ -75,6 +75,17 @@ const ProjectArticle = ({ project }) => (
                         <ArrowUpRight size={12} className="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
                     </a>
                 )}
+                {project.caseStudy && (
+                    <a
+                        href={project.caseStudy}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="group flex items-center gap-2 font-mono text-xs text-accent hover:text-accent-dark transition-colors"
+                    >
+                        Case study
+                        <ArrowUpRight size={12} className="group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
+                    </a>
+                )}
             </div>
         </div>
     </motion.article>
@@ -116,7 +127,7 @@ const Projects = () => {
             // TODO(Carlos): add a usage or time-saved figure here if TACOLCY agrees to share one.
             result: 'Staff record an intake, service or pantry visit once, and that data feeds the grant reports.',
             tags: ['React', 'Azure Functions', 'Python', 'SQL Server', 'Docker'],
-            demo: 'https://tacolcy.azurewebsites.net/',
+            caseStudy: 'https://kojoanalytics.com/case-studies/tacolcy/',
             number: '04',
         },
     ];
@@ -125,20 +136,12 @@ const Projects = () => {
         {
             title: 'Argus — Autonomous Trading Agent',
             subtitle: 'Personal Project · Multi-Agent AI System · Decision Layer Open-Sourced',
-            description: 'An autonomous trading system for US equities, crypto, and options, built as a five-stage agent pipeline — screener, research, signal, risk, execution — with 15+ guardrails that run in two postures: binary rejection, or a sliding scale that shrinks position size instead of refusing outright. A learning subsystem retunes signal weights, thresholds, and regime-specific sizing from realized outcomes, with regime detection, MFE/MAE outcome tracking, P&L attribution, and counterfactual logging underneath it.',
-            result: 'I open-sourced the decision layer — the agent pipeline, the guardrails, and the adaptive-learning subsystem — with the brokerage and notification adapters replaced by signature-compatible stubs, so the repo can be read and audited but cannot place an order. The part worth studying is the validation lane: a proposed parameter change becomes a candidate row, runs in shadow against live bars, and only reaches production after promotion and binomial significance gates clear it — rejections recorded, not silently dropped. Published results are measured rather than marketed, including where the system is weak.',
+            description: 'An autonomous trading system for US equities, crypto and options. Five agent stages handle screening, research, signals, risk and execution, with 15+ guardrails that can shrink a position or reject it.',
+            result: 'I open-sourced the decision layer so it can be read and audited, but the public repo cannot place an order. Proposed parameter changes run in shadow against live market data and must pass statistical checks before they reach production.',
             tags: ['Python', 'LangGraph', 'OpenAI', 'Alpaca API', 'PostgreSQL', 'Azure', 'React'],
             github: 'https://github.com/orbek/argus-trading-decision-layer',
             demo: 'https://argus.databarbosa.com',
             number: '05',
-        },
-        {
-            title: 'PNL Report Agent',
-            subtitle: 'Financial Analysis AI',
-            description: 'AI-powered financial analysis system that automatically identifies anomalies in P&L reports using multi-agent architecture with statistical analysis, vector similarity search, and GPT-4 report generation.',
-            result: 'Automated anomaly detection across financial statements with natural language explanations.',
-            tags: ['Python', 'OpenAI GPT-4', 'LangGraph', 'ChromaDB', 'RAG'],
-            number: '06',
         },
         {
             title: 'Enterprise Voice Agents',
@@ -147,7 +150,7 @@ const Projects = () => {
             result: 'Safety is mechanically provable: release-blocking CI evals enforce zero clinical advice / zero refill approvals (PatientLine) and a Luhn-checked scan proving zero card numbers in any transcript or log (WillCall) — shipped with Terraform IaC, BAA/PCI data-flow mapping, and ADRs defending every decision.',
             tags: ['Python', 'LiveKit', 'SIP', 'LLM', 'HIPAA', 'PCI DSS', 'Terraform'],
             github: 'https://github.com/orbek/voice-agent-reference-architectures',
-            number: '07',
+            number: '06',
         },
     ];
 
@@ -157,6 +160,11 @@ const Projects = () => {
             description: 'Grant management system for tracking metrics and objectives',
             tags: ['Azure', 'Streamlit', 'SQL Server'],
             demo: 'https://mdcgrant.azurewebsites.net',
+        },
+        {
+            title: 'P&L Report Agent',
+            description: 'Multi-agent system that flags anomalies in P&L reports and explains them in plain language',
+            tags: ['Python', 'LangGraph', 'RAG'],
         },
         {
             title: 'Deep Learning Research',
@@ -262,7 +270,7 @@ const Projects = () => {
                                 <p className="sm:flex-1 text-sm text-neutral-400">{project.description}</p>
                                 <div className="sm:flex-shrink-0 flex gap-2 sm:ml-4">
                                     {project.tags.map((tag, i) => (
-                                        <span key={i} className="font-mono text-[10px] text-neutral-300">
+                                        <span key={i} className="font-mono text-[10px] text-neutral-500">
                                             {tag}
                                         </span>
                                     ))}

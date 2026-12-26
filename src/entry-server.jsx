@@ -8,7 +8,7 @@ import App from './App.jsx';
 import { posts } from './data/posts';
 
 export const routes = [
-    { path: '/' },
+    { path: '/', image: '/assets/images/home-cover.png' },
     // Posts with `href` are standalone pages in public/; don't overwrite them.
     ...posts.filter((post) => !post.href).map((post) => ({
         path: `/blog/${post.slug}`,
