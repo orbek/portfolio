@@ -21,8 +21,8 @@ const Contact = () => {
                             <span className="text-accent">together.</span>
                         </h2>
                         <p className="text-neutral-500 leading-relaxed max-w-md">
-                            Open to opportunities in AI implementation and data science —
-                            including contract and advisory work through my firm,{' '}
+                            Open to conversations about AI and technology leadership. I also take
+                            on contract and advisory work through my firm,{' '}
                             <a
                                 href="https://kojoanalytics.com"
                                 target="_blank"
@@ -31,7 +31,8 @@ const Contact = () => {
                             >
                                 Kojo Analytics
                             </a>
-                            . If you have a problem worth solving, I'd like to hear about it.
+                            , including forward deployed engagements where I work inside a
+                            client's team to build and roll out a system.
                         </p>
                     </motion.div>
 
