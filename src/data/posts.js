@@ -3,10 +3,11 @@
 import beautyOfLearning from '../posts/beauty-of-learning-begins-with-why.jsx';
 import ticketRouting from '../posts/ticket-routing-frontier-models.jsx';
 import portalsToAgents from '../posts/from-portals-to-agents.js';
+import agenticForEveryone from '../posts/agentic-ai-for-everyone.jsx';
 
 // Newest first.
 // A post with `href` is a standalone page in public/ and is linked directly.
-export const posts = [beautyOfLearning, ticketRouting, portalsToAgents].sort(
+export const posts = [beautyOfLearning, ticketRouting, portalsToAgents, agenticForEveryone].sort(
     (a, b) => new Date(b.date) - new Date(a.date),
 );
 
